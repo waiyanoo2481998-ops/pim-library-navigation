@@ -7,6 +7,7 @@
   const language = document.querySelector('#ebook-language');
   const count = document.querySelector('#ebook-count');
   const alphabet = document.querySelector('[data-alphabet]');
+  const tools = document.querySelector('.ebook-tools');
   const reader = document.querySelector('#ebook-reader');
   const frame = document.querySelector('#ebook-frame');
   const readerTitle = document.querySelector('#ebook-reader-title');
@@ -53,7 +54,19 @@
   language.addEventListener('change', applyFilters);
 
   function isDemoAuthenticated() {
-    try { return localStorage.getItem(loginStorageKey) === 'yes'; } catch (err) { return false; }
+    try { return sessionStorage.getItem(loginStorageKey) === 'yes'; } catch (err) { return false; }
+  }
+
+  function setLibraryLocked(locked) {
+    if (tools) tools.hidden = locked;
+    grid.hidden = locked;
+    if (locked) {
+      reader.hidden = true;
+      login.hidden = false;
+    } else {
+      login.hidden = true;
+      applyFilters();
+    }
   }
 
   function openBook(button) {
@@ -81,22 +94,33 @@
     const button = event.target.closest('[data-read-online]');
     if (!button) return;
     event.preventDefault();
-    if (button.dataset.mobileUrl || isDemoAuthenticated()) openBook(button);
+    if (isDemoAuthenticated()) openBook(button);
     else showLogin(button);
   });
 
   loginForm?.addEventListener('submit', event => {
     event.preventDefault();
-    try { localStorage.setItem(loginStorageKey, 'yes'); } catch (err) { /* demo still works for this visit */ }
+    const studentId = document.querySelector('#ebook-student-id')?.value.trim() || '';
+    const password = document.querySelector('#ebook-password')?.value.trim() || '';
+    if (!studentId || !password) {
+      loginForm.reportValidity?.();
+      return;
+    }
+    try { sessionStorage.setItem(loginStorageKey, 'yes'); } catch (err) { /* demo still works for this visit */ }
     login.hidden = true;
+    setLibraryLocked(false);
     if (pendingBook) openBook(pendingBook);
     pendingBook = null;
   });
-  cancelLogin?.addEventListener('click', () => { login.hidden = true; pendingBook = null; });
+  cancelLogin?.addEventListener('click', () => {
+    if (!isDemoAuthenticated()) return;
+    login.hidden = true;
+    pendingBook = null;
+  });
   closeReader.addEventListener('click', () => {
     reader.hidden = true;
     frame.src = 'about:blank';
   });
 
-  applyFilters();
+  setLibraryLocked(!isDemoAuthenticated());
 })();
