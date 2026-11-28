@@ -14,13 +14,13 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html"><img src="images/pim-logo.png" alt="Panyapiwat Institute of Management" width="48" height="47"><span class="brand-text">PIM <span class="accent">Library</span><span class="brand-extra"> Navigation</span></span></a>
-            <nav class="nav" aria-label="Main">
+      <nav class="nav" aria-label="Main">
         <a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg><span data-i18n="nav.home">Home</span></a>
         <a href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span data-i18n="nav.search">Search</span></a>
         <a class="ebook-link" href="ebooks.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.7-1 5.3-1 8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/><path d="M20 5.5c-2.7-1 5.3-1 8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/><path d="M12 6v13"/></svg><span class="nav-ebook-full" data-i18n="nav.ebooks">Read Online E-books</span><span class="nav-ebook-short" aria-hidden="true">E-books</span></a>
         <a class="reserve-link" href="https://elibrary.pim.ac.th/rr/auth/login/?next=/rr/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h5"/></svg><span data-i18n="nav.reserve">Reserve</span></a>
         <a href="map.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span data-i18n="nav.map">Map</span></a>
-        <a href="guide.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.7-1 5.3-1 8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/><path d="M20 5.5c-2.7-1-5.3-1-8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/></svg><span data-i18n="nav.guide">Guide</span></a>
+        <a href="guide.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c2.7-1 5.3-1 8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/><path d="M20 5.5c2.7-1 5.3-1-8 .5v13c-2.7-1.5-5.3-1.5-8-.5z"/></svg><span data-i18n="nav.guide">Guide</span></a>
       </nav>
     </div>
   </header>
@@ -29,50 +29,9 @@
     <h1 data-i18n="ebook.title">Read Online E-books</h1>
     <p class="lead" data-i18n="ebook.lead">Choose a title and read it inside this page. Search by title or author, filter by the first letter, or choose a language.</p>
     <div class="notice-card"><strong data-i18n="ebook.noticeTitle">Copyright-safe reading collection</strong><br><span data-i18n="ebook.notice">These public-domain titles open in a reader hosted inside this website. The editions are sourced from Standard Ebooks, a free public-domain collection.</span></div>
-
-    <section class="ebook-login" id="ebook-login" hidden aria-labelledby="ebook-login-title">
-      <div class="ebook-login-card">
-        <span class="eyebrow" data-i18n="ebook.loginEyebrow">PIM STUDENT ACCESS · DEMO</span>
-        <h2 id="ebook-login-title" data-i18n="ebook.loginTitle">Sign in to read online</h2>
-        <p data-i18n="ebook.loginLead">This school-project demo lets any Student ID and password continue. No real PIM account is checked.</p>
-        <div class="demo-warning" role="note"><strong data-i18n="ebook.demoLabel">Demo only</strong><span data-i18n="ebook.demoWarning">Do not enter a real PIM password. Use sample details such as student01 and demo123.</span></div>
-        <form id="ebook-login-form">
-          <label><span data-i18n="ebook.studentId">Student ID</span><input id="ebook-student-id" name="studentId" autocomplete="username" data-i18n-placeholder="ebook.studentPh" placeholder="e.g. student01"></label>
-          <label><span data-i18n="ebook.password">Password</span><input id="ebook-password" name="password" type="password" autocomplete="current-password" data-i18n-placeholder="ebook.passwordPh" placeholder="Any demo password"></label>
-          <div class="ebook-login-actions"><button class="btn" type="submit" data-i18n="ebook.login">Continue to E-books</button><button class="btn btn-ghost" id="cancel-ebook-login" type="button" data-i18n="ebook.cancel">Cancel</button></div>
-        </form>
-      </div>
-    </section>
-
-    <section class="ebook-reader" id="ebook-reader" hidden aria-label="Online book reader" data-i18n-aria-label="ebook.readerAria">
-      <div class="reader-heading"><div><span class="eyebrow" data-i18n="ebook.now">NOW READING</span><h2 id="ebook-reader-title" data-i18n="ebook.select">Select a book</h2></div><button class="btn btn-ghost" id="close-ebook-reader" type="button" data-i18n="ebook.close">Close reader</button></div>
-      <iframe id="ebook-frame" title="Online e-book reader" data-i18n-title="ebook.readerTitle" src="about:blank" loading="lazy"></iframe>
-      <p class="reader-fallback"><span data-i18n="ebook.fallback">If the reader does not load,</span> <a id="ebook-reader-fallback" href="#" target="_blank" rel="noopener noreferrer" data-i18n="ebook.openTab">open this book in a new tab</a>.</p>
-    </section>
-
-    <section class="ebook-tools" aria-label="Find an e-book" data-i18n-aria-label="ebook.toolsAria">
-      <div class="ebook-tool-row">
-        <label class="ebook-search"><span data-i18n="ebook.search">Search books</span>
-          <input id="ebook-query" type="search" placeholder="Title or author" data-i18n-placeholder="ebook.placeholder" autocomplete="off">
-        </label>
-        <label><span data-i18n="ebook.language">Language</span>
-          <select id="ebook-language">
-            <option value="all" data-i18n="ebook.allLanguages">All languages</option>
-            <option value="English">English</option>
-            <option value="ไทย">ไทย</option>
-            <option value="မြန်မာ">မြန်မာ</option>
-            <option value="Tiếng Việt">Tiếng Việt</option>
-            <option value="中文">中文</option>
-            <option value="日本語">日本語</option>
-            <option value="한국어">한국어</option>
-            <option value="Bahasa Melayu">Bahasa Melayu</option>
-          </select>
-        </label>
-        <span class="ebook-count" id="ebook-count" aria-live="polite"></span>
-      </div>
-      <div class="alphabet" data-alphabet aria-label="Filter books by first letter" data-i18n-aria-label="ebook.alphabetAria"></div>
-    </section>
-
+    <section class="ebook-login" id="ebook-login" hidden aria-labelledby="ebook-login-title"><div class="ebook-login-card"><span class="eyebrow" data-i18n="ebook.loginEyebrow">PIM STUDENT ACCESS · DEMO</span><h2 id="ebook-login-title" data-i18n="ebook.loginTitle">Sign in to read online</h2><p data-i18n="ebook.loginLead">This school-project demo lets any Student ID and password continue. No real PIM account is checked.</p><div class="demo-warning" role="note"><strong data-i18n="ebook.demoLabel">Demo only</strong><span data-i18n="ebook.demoWarning">Do not enter a real PIM password. Use sample details such as student01 and demo123.</span></div><form id="ebook-login-form"><label><span data-i18n="ebook.studentId">Student ID</span><input id="ebook-student-id" name="studentId" autocomplete="username" data-i18n-placeholder="ebook.studentPh" placeholder="e.g. student01"></label><label><span data-i18n="ebook.password">Password</span><input id="ebook-password" name="password" type="password" autocomplete="current-password" data-i18n-placeholder="ebook.passwordPh" placeholder="Any demo password"></label><div class="ebook-login-actions"><button class="btn" type="submit" data-i18n="ebook.login">Continue to E-books</button><button class="btn btn-ghost" id="cancel-ebook-login" type="button" data-i18n="ebook.cancel">Cancel</button></div></form></div></section>
+    <section class="ebook-reader" id="ebook-reader" hidden aria-label="Online book reader" data-i18n-aria-label="ebook.readerAria"><div class="reader-heading"><div><span class="eyebrow" data-i18n="ebook.now">NOW READING</span><h2 id="ebook-reader-title" data-i18n="ebook.select">Select a book</h2></div><button class="btn btn-ghost" id="close-ebook-reader" type="button" data-i18n="ebook.close">Close reader</button></div><iframe id="ebook-frame" title="Online e-book reader" data-i18n-title="ebook.readerTitle" src="about:blank" loading="lazy"></iframe><p class="reader-fallback"><span data-i18n="ebook.fallback">If the reader does not load,</span> <a id="ebook-reader-fallback" href="#" target="_blank" rel="noopener noreferrer" data-i18n="ebook.openTab">open this book in a new tab</a>.</p></section>
+    <section class="ebook-tools" aria-label="Find an e-book" data-i18n-aria-label="ebook.toolsAria"><div class="ebook-tool-row"><label class="ebook-search"><span data-i18n="ebook.search">Search books</span><input id="ebook-query" type="search" placeholder="Title or author" data-i18n-placeholder="ebook.placeholder" autocomplete="off"></label><label><span data-i18n="ebook.language">Language</span><select id="ebook-language"><option value="all" data-i18n="ebook.allLanguages">All languages</option><option value="English">English</option><option value="ไทย">ไทย</option><option value="မြန်မာ">မြန်မာ</option><option value="Tiếng Việt">Tiếng Việt</option><option value="中文">中文</option><option value="日本語">日本語</option><option value="한국어">한국어</option><option value="Bahasa Melayu">Bahasa Melayu</option></select></label><span class="ebook-count" id="ebook-count" aria-live="polite"></span></div><div class="alphabet" data-alphabet aria-label="Filter books by first letter" data-i18n-aria-label="ebook.alphabetAria"></div></section>
     <section class="ebook-grid" data-ebook-grid aria-label="Public-domain e-books">
       <article class="card ebook-card" data-ebook-card data-language="English" data-letter="P" data-search="pride and prejudice jane austen english"><img src="images/covers/ebook-pride.svg" alt="Pride and Prejudice cover"><div><span class="book-badge format" data-i18n="ebook.format">E-book · English</span><h2>Pride and Prejudice</h2><p>Jane Austen</p><button class="btn btn-small" type="button" data-read-online data-title="Pride and Prejudice" data-reader-url="pride.html" data-i18n="ebook.read">Read inside site ↗</button></div></article>
       <article class="card ebook-card" data-ebook-card data-language="English" data-letter="A" data-search="alice adventures wonderland lewis carroll english"><img src="images/covers/ebook-alice.svg" alt="Alice's Adventures in Wonderland cover"><div><span class="book-badge format" data-i18n="ebook.format">E-book · English</span><h2>Alice’s Adventures in Wonderland</h2><p>Lewis Carroll</p><button class="btn btn-small" type="button" data-read-online data-title="Alice’s Adventures in Wonderland" data-reader-url="alice.html" data-i18n="ebook.read">Read inside site ↗</button></div></article>
@@ -82,6 +41,10 @@
       <article class="card ebook-card" data-ebook-card data-language="English" data-letter="M" data-search="moby dick whale herman melville english"><img src="images/covers/ebook-moby.svg" alt="Moby-Dick cover"><div><span class="book-badge format" data-i18n="ebook.format">E-book · English</span><h2>Moby-Dick; or, The Whale</h2><p>Herman Melville</p><button class="btn btn-small" type="button" data-read-online data-title="Moby-Dick; or, The Whale" data-reader-url="moby.html" data-i18n="ebook.read">Read inside site ↗</button></div></article>
       <article class="card ebook-card" data-ebook-card data-language="English" data-letter="T" data-search="the great gatsby f scott fitzgerald english"><img src="images/covers/ebook-gatsby.svg" alt="The Great Gatsby cover"><div><span class="book-badge format" data-i18n="ebook.format">E-book · English</span><h2>The Great Gatsby</h2><p>F. Scott Fitzgerald</p><button class="btn btn-small" type="button" data-read-online data-title="The Great Gatsby" data-reader-url="gatsby.html" data-i18n="ebook.read">Read inside site ↗</button></div></article>
       <article class="card ebook-card" data-ebook-card data-language="English" data-letter="A" data-search="a tale two cities charles dickens english"><img src="images/covers/ebook-tale.svg" alt="A Tale of Two Cities cover"><div><span class="book-badge format" data-i18n="ebook.format">E-book · English</span><h2>A Tale of Two Cities</h2><p>Charles Dickens</p><button class="btn btn-small" type="button" data-read-online data-title="A Tale of Two Cities" data-reader-url="tale.html" data-i18n="ebook.read">Read inside site ↗</button></div></article>
+      <article class="card ebook-card" data-ebook-card data-language="မြန်မာ" data-letter="L" data-search="lay kyun yan aung phaung daw oo pagoda ashin theravamsa burmese myanmar"><img src="images/covers/ebook-lay-kyun-yan.svg" alt="Lay Kyun Yan Aung Phaung-Daw-Oo Pagoda cover"><div><span class="book-badge format">E-book · မြန်မာ</span><h2>Lay Kyun Yan Aung Phaung-Daw-Oo Pagoda</h2><p>Ashin Theravamsa</p><button class="btn btn-small" type="button" data-read-online data-title="Lay Kyun Yan Aung Phaung-Daw-Oo Pagoda" data-reader-url="lay-kyun-yan.html">Read inside site ↗</button></div></article>
+      <article class="card ebook-card" data-ebook-card data-language="မြန်မာ" data-letter="M" data-search="mahathatipatthana thote ahnit chote ashin nandamalabhivamsa burmese myanmar"><img src="images/covers/ebook-mahathatipatthana.svg" alt="Mahathatipatthana Thote Ahnit-Chote cover"><div><span class="book-badge format">E-book · မြန်မာ</span><h2>Mahathatipatthana Thote Ahnit-Chote</h2><p>Ashin Nandamalabhivamsa</p><button class="btn btn-small" type="button" data-read-online data-title="Mahathatipatthana Thote Ahnit-Chote" data-reader-url="mahathatipatthana.html">Read inside site ↗</button></div></article>
+      <article class="card ebook-card" data-ebook-card data-language="မြန်မာ" data-letter="S" data-search="sa ote thayka thotapan ashin thoma burmese myanmar"><img src="images/covers/ebook-sa-ote-thayka.svg" alt="Sa-Ote Thayka Thotapan cover"><div><span class="book-badge format">E-book · မြန်မာ</span><h2>Sa-Ote Thayka Thotapan</h2><p>Ashin Thoma</p><button class="btn btn-small" type="button" data-read-online data-title="Sa-Ote Thayka Thotapan" data-reader-url="sa-ote-thayka.html">Read inside site ↗</button></div></article>
+      <article class="card ebook-card" data-ebook-card data-language="မြန်မာ" data-letter="Y" data-search="yahantar tot ee aung dagun ashin abhijatabhivamsa burmese myanmar"><img src="images/covers/ebook-yahantar-tot-ee.svg" alt="Yahantar-tot-ee Aung-Dagun cover"><div><span class="book-badge format">E-book · မြန်မာ</span><h2>Yahantar-tot-ee Aung-Dagun</h2><p>Ashin Abhijatabhivamsa</p><button class="btn btn-small" type="button" data-read-online data-title="Yahantar-tot-ee Aung-Dagun" data-reader-url="yahantar-tot-ee.html">Read inside site ↗</button></div></article>
     </section>
   </main>
   <footer class="site-footer"><div class="container">PIM Library Navigation · UX/UI Design Thinking Final Project · Group: Ordinary People</div></footer>
