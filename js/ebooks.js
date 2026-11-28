@@ -27,10 +27,11 @@
     const lang = language.value;
     let visible = 0;
     cards.forEach(card => {
+      const hasVerifiedPdf = Boolean(card.querySelector('[data-mobile-url]'));
       const matchesText = !text || card.dataset.search.includes(text);
       const matchesLanguage = lang === 'all' || card.dataset.language === lang;
       const matchesLetter = letter === 'all' || card.dataset.letter === letter;
-      const show = matchesText && matchesLanguage && matchesLetter;
+      const show = hasVerifiedPdf && matchesText && matchesLanguage && matchesLetter;
       card.hidden = !show;
       if (show) visible += 1;
     });
@@ -56,14 +57,10 @@
   }
 
   function openBook(button) {
-    // iOS Safari does not reliably render a PDF nested inside an iframe.
-    // Use the local canvas reader on phones so the book stays inside this site.
-    const isPhone = window.matchMedia('(max-width: 700px)').matches || /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-    if (button.dataset.mobileUrl && isPhone) {
-      const readerUrl = new URL('mobile-ebook-reader.html', window.location.href);
-      readerUrl.searchParams.set('pdf', button.dataset.mobileUrl);
-      readerUrl.searchParams.set('title', button.dataset.title || 'Reading Ebook');
-      window.location.href = readerUrl.href;
+    // Only verified local PDF books are shown. Open the same-domain PDF itself
+    // so the phone browser displays it like a normal PDF, without an HTML wrapper.
+    if (button.dataset.mobileUrl) {
+      window.location.href = button.dataset.mobileUrl;
       return;
     }
     readerTitle.textContent = button.dataset.title;
@@ -84,7 +81,7 @@
     const button = event.target.closest('[data-read-online]');
     if (!button) return;
     event.preventDefault();
-    if (isDemoAuthenticated()) openBook(button);
+    if (button.dataset.mobileUrl || isDemoAuthenticated()) openBook(button);
     else showLogin(button);
   });
 
