@@ -1,1 +1,32 @@
-{"routes":[{"path":"/","title":"PIM Library Navigation"},{"path":"/index.html","title":"PIM Library Navigation"},{"path":"/search.html","title":"Book Search"},{"path":"/map.html","title":"Library Map"},{"path":"/guide.html","title":"Library Guide"},{"path":"/import.html","title":"Book Import"}]}
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "PIM Library Navigation"
+    },
+    {
+      "path": "/index.html",
+      "title": "PIM Library Navigation"
+    },
+    {
+      "path": "/search.html",
+      "title": "Book Search"
+    },
+    {
+      "path": "/map.html",
+      "title": "Library Map"
+    },
+    {
+      "path": "/guide.html",
+      "title": "Library Guide"
+    },
+    {
+      "path": "/import.html",
+      "title": "Book Import"
+    },
+    {
+      "path": "/ebooks.html",
+      "title": "Read Online E-books"
+    }
+  ]
+}
