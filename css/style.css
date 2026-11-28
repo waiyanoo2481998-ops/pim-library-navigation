@@ -1345,6 +1345,17 @@ html[data-theme="dark"] .theme-toggle { color: var(--text); background: rgba(255
 .letter-btn:hover, .letter-btn.is-active { background: var(--green-700); border-color: var(--green-700); color: #fff; }
 .ebook-card[hidden] { display: none; }
 .ebook-reader { margin: 1.5rem 0; padding: 1rem; border: 2px solid var(--green-700); border-radius: var(--radius); background: var(--surface); box-shadow: 0 8px 24px rgba(29,58,34,.14); scroll-margin-top: 88px; }
+.ebook-login { margin: 1.5rem 0; scroll-margin-top: 88px; }
+.ebook-login[hidden] { display: none; }
+.ebook-login-card { max-width: 620px; padding: 1.25rem; border: 2px solid var(--green-700); border-radius: var(--radius); background: var(--surface); box-shadow: 0 8px 24px rgba(29,58,34,.14); }
+.ebook-login-card h2 { margin: 0 0 .45rem; }
+.ebook-login-card p { margin: 0 0 1rem; color: var(--muted); }
+.ebook-login-card form { display: grid; gap: .8rem; }
+.ebook-login-card label { display: grid; gap: .3rem; color: var(--green-900); font-weight: 800; }
+.ebook-login-card input { min-height: 42px; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; }
+.demo-warning { display: flex; gap: .55rem; align-items: flex-start; margin: 0 0 1rem; padding: .7rem .8rem; border-radius: 10px; background: var(--sage-soft); color: var(--green-900); font-size: .9rem; }
+.demo-warning span { color: var(--muted); }
+.ebook-login-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .2rem; }
 .ebook-reader[hidden] { display: none; }
 .reader-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
 .reader-heading h2 { margin: 0; }
