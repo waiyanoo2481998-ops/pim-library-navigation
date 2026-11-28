@@ -12,6 +12,11 @@
   const readerTitle = document.querySelector('#ebook-reader-title');
   const readerFallback = document.querySelector('#ebook-reader-fallback');
   const closeReader = document.querySelector('#close-ebook-reader');
+  const login = document.querySelector('#ebook-login');
+  const loginForm = document.querySelector('#ebook-login-form');
+  const cancelLogin = document.querySelector('#cancel-ebook-login');
+  const loginStorageKey = 'pim:ebook-demo-auth';
+  let pendingBook = null;
   let letter = 'all';
 
   const letters = ['all', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
@@ -46,16 +51,41 @@
   query.addEventListener('input', applyFilters);
   language.addEventListener('change', applyFilters);
 
-  grid.addEventListener('click', event => {
-    const button = event.target.closest('[data-read-online]');
-    if (!button) return;
-    event.preventDefault();
+  function isDemoAuthenticated() {
+    try { return localStorage.getItem(loginStorageKey) === 'yes'; } catch (err) { return false; }
+  }
+
+  function openBook(button) {
     readerTitle.textContent = button.dataset.title;
     frame.src = button.dataset.readerUrl;
     readerFallback.href = button.dataset.readerUrl;
     reader.hidden = false;
     reader.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function showLogin(button) {
+    pendingBook = button;
+    login.hidden = false;
+    login.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    document.querySelector('#ebook-student-id')?.focus();
+  }
+
+  grid.addEventListener('click', event => {
+    const button = event.target.closest('[data-read-online]');
+    if (!button) return;
+    event.preventDefault();
+    if (isDemoAuthenticated()) openBook(button);
+    else showLogin(button);
   });
+
+  loginForm?.addEventListener('submit', event => {
+    event.preventDefault();
+    try { localStorage.setItem(loginStorageKey, 'yes'); } catch (err) { /* demo still works for this visit */ }
+    login.hidden = true;
+    if (pendingBook) openBook(pendingBook);
+    pendingBook = null;
+  });
+  cancelLogin?.addEventListener('click', () => { login.hidden = true; pendingBook = null; });
   closeReader.addEventListener('click', () => {
     reader.hidden = true;
     frame.src = 'about:blank';
