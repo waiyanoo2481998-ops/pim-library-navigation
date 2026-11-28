@@ -37,8 +37,8 @@
         <p data-i18n="ebook.loginLead">This school-project demo lets any Student ID and password continue. No real PIM account is checked.</p>
         <div class="demo-warning" role="note"><strong data-i18n="ebook.demoLabel">Demo only</strong><span data-i18n="ebook.demoWarning">Do not enter a real PIM password. Use sample details such as student01 and demo123.</span></div>
         <form id="ebook-login-form">
-          <label><span data-i18n="ebook.studentId">Student ID</span><input id="ebook-student-id" name="studentId" autocomplete="username" data-i18n-placeholder="ebook.studentPh" placeholder="e.g. student01"></label>
-          <label><span data-i18n="ebook.password">Password</span><input id="ebook-password" name="password" type="password" autocomplete="current-password" data-i18n-placeholder="ebook.passwordPh" placeholder="Any demo password"></label>
+          <label><span data-i18n="ebook.studentId">Student ID</span><input id="ebook-student-id" name="studentId" autocomplete="username" data-i18n-placeholder="ebook.studentPh" placeholder="e.g. student01" required></label>
+          <label><span data-i18n="ebook.password">Password</span><input id="ebook-password" name="password" type="password" autocomplete="current-password" data-i18n-placeholder="ebook.passwordPh" placeholder="Any demo password" required></label>
           <div class="ebook-login-actions"><button class="btn" type="submit" data-i18n="ebook.login">Continue to E-books</button><button class="btn btn-ghost" id="cancel-ebook-login" type="button" data-i18n="ebook.cancel">Cancel</button></div>
         </form>
       </div>
@@ -147,6 +147,6 @@
     </section>
   </main>
   <footer class="site-footer"><div class="container">PIM Library Navigation · UX/UI Design Thinking Final Project · Group: Ordinary People</div></footer>
-  <script src="js/i18n.js"></script><script src="js/common.js"></script><script src="js/theme.js"></script><script src="js/ebooks.js?v=20261128-multilang3"></script>
+  <script src="js/i18n.js"></script><script src="js/common.js"></script><script src="js/theme.js"></script><script src="js/ebooks.js?v=20261128-login1"></script>
 </body>
 </html>
