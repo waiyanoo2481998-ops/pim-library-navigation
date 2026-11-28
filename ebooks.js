@@ -51,8 +51,8 @@
     if (!button) return;
     event.preventDefault();
     readerTitle.textContent = button.dataset.title;
-    frame.src = button.dataset.readOnline;
-    readerFallback.href = button.dataset.readOnline;
+    frame.src = button.dataset.readerUrl;
+    readerFallback.href = button.dataset.readerUrl;
     reader.hidden = false;
     reader.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
