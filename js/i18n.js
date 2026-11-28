@@ -1634,6 +1634,12 @@ function applyI18n(root = document) {
 function addLangSwitch() {
   const header = document.querySelector('.site-header .container');
   if (!header) return;
+  let tools = header.querySelector('.header-tools');
+  if (!tools) {
+    tools = document.createElement('div');
+    tools.className = 'header-tools';
+    header.appendChild(tools);
+  }
   const sw = document.createElement('div');
   sw.className = 'lang-switch';
   sw.setAttribute('role', 'group');
@@ -1649,7 +1655,7 @@ function addLangSwitch() {
     url.searchParams.delete('lang');
     location.replace(url);
   });
-  header.appendChild(sw);
+  tools.appendChild(sw);
 }
 
 applyI18n();

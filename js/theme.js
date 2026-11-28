@@ -9,12 +9,13 @@
   function addToggle() {
     const header = document.querySelector('.site-header .container');
     if (!header || header.querySelector('.theme-toggle')) return;
+    const tools = header.querySelector('.header-tools') || header;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'theme-toggle';
     button.setAttribute('aria-pressed', String(mode === 'dark'));
     button.setAttribute('aria-label', 'Toggle dark mode');
-    header.appendChild(button);
+    tools.appendChild(button);
     const render = () => {
       const dark = root.dataset.theme === 'dark';
       button.textContent = dark ? '☀ Light' : '☾ Dark';
