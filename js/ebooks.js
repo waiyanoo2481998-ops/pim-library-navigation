@@ -15,7 +15,7 @@
   let letter = 'all';
 
   const letters = ['all', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
-  alphabet.innerHTML = letters.map(item => `<button type="button" class="letter-btn${item === 'all' ? ' is-active' : ''}" data-letter="${item}" aria-pressed="${item === 'all'}">${item === 'all' ? 'All' : item}</button>`).join('');
+  alphabet.innerHTML = letters.map(item => `<button type="button" class="letter-btn${item === 'all' ? ' is-active' : ''}" data-letter="${item}" aria-pressed="${item === 'all'}">${item === 'all' && typeof t === 'function' ? t('ebook.all') : item === 'all' ? 'All' : item}</button>`).join('');
 
   function applyFilters() {
     const text = (query.value || '').trim().toLowerCase();
@@ -29,7 +29,7 @@
       card.hidden = !show;
       if (show) visible += 1;
     });
-    count.textContent = `${visible} book${visible === 1 ? '' : 's'} shown`;
+    count.textContent = typeof t === 'function' ? t(visible === 1 ? 'ebook.count1' : 'ebook.count', { n: visible }) : `${visible} book${visible === 1 ? '' : 's'} shown`;
   }
 
   alphabet.addEventListener('click', event => {
@@ -51,8 +51,8 @@
     if (!button) return;
     event.preventDefault();
     readerTitle.textContent = button.dataset.title;
-    frame.src = button.dataset.readOnline;
-    readerFallback.href = button.dataset.readOnline;
+    frame.src = button.dataset.readerUrl;
+    readerFallback.href = button.dataset.readerUrl;
     reader.hidden = false;
     reader.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });

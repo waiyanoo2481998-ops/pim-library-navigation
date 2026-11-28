@@ -1545,6 +1545,14 @@ const STRINGS = {
     "ms": "Gunakan \"Buka pada telefon anda\" di bahagian bawah mana-mana halaman untuk menyambung pada telefon anda di halaman yang sama.",
   },
 
+  "ebook.eyebrow": { "en": "PIM LIBRARY NAVIGATION · DIGITAL READING", "th": "PIM LIBRARY NAVIGATION · การอ่านดิจิทัล", "my": "PIM LIBRARY NAVIGATION · ဒစ်ဂျစ်တယ်စာဖတ်ခြင်း", "vi": "PIM LIBRARY NAVIGATION · ĐỌC KỸ THUẬT SỐ", "zh": "PIM LIBRARY NAVIGATION · 数字阅读", "ja": "PIM LIBRARY NAVIGATION · デジタル読書", "ko": "PIM LIBRARY NAVIGATION · 디지털 독서", "ms": "PIM LIBRARY NAVIGATION · BACAAN DIGITAL" },
+  "ebook.all": { "en": "All", "th": "ทั้งหมด", "my": "အားလုံး", "vi": "Tất cả", "zh": "全部", "ja": "すべて", "ko": "전체", "ms": "Semua" },
+  "ebook.format": { "en": "E-book · English", "th": "E-book · ภาษาอังกฤษ", "my": "E-book · အင်္ဂလိပ်", "vi": "E-book · Tiếng Anh", "zh": "电子书 · 英语", "ja": "E-book · 英語", "ko": "E-book · 영어", "ms": "E-book · Inggeris" },
+  "ebook.placeholder": { "en": "Title or author", "th": "ชื่อเรื่องหรือผู้แต่ง", "my": "ခေါင်းစဉ် သို့မဟုတ် စာရေးသူ", "vi": "Tên sách hoặc tác giả", "zh": "书名或作者", "ja": "タイトルまたは著者", "ko": "제목 또는 저자", "ms": "Tajuk atau pengarang" },
+  "ebook.readerAria": { "en": "Online book reader", "th": "เครื่องอ่านหนังสือออนไลน์", "my": "အွန်လိုင်းစာဖတ်ကိရိယာ", "vi": "Trình đọc sách trực tuyến", "zh": "在线阅读器", "ja": "オンライン書籍リーダー", "ko": "온라인 도서 리더", "ms": "Pembaca buku dalam talian" },
+  "ebook.readerTitle": { "en": "Online e-book reader", "th": "เครื่องอ่าน E-book ออนไลน์", "my": "အွန်လိုင်း E-book ဖတ်ကိရိယာ", "vi": "Trình đọc E-book trực tuyến", "zh": "在线电子书阅读器", "ja": "オンライン電子書籍リーダー", "ko": "온라인 전자책 리더", "ms": "Pembaca E-book dalam talian" },
+  "ebook.toolsAria": { "en": "Find an e-book", "th": "ค้นหา E-book", "my": "E-book ရှာရန်", "vi": "Tìm E-book", "zh": "查找电子书", "ja": "E-bookを探す", "ko": "전자책 찾기", "ms": "Cari E-book" },
+  "ebook.alphabetAria": { "en": "Filter books by first letter", "th": "กรองหนังสือตามตัวอักษรแรก", "my": "စာအုပ်များကို ပထမစာလုံးဖြင့် စစ်ထုတ်ရန်", "vi": "Lọc sách theo chữ cái đầu", "zh": "按首字母筛选书籍", "ja": "頭文字で本を絞り込む", "ko": "첫 글자로 도서 필터링", "ms": "Tapis buku mengikut huruf pertama" },
   "ebook.title": {
     "en": "Read Online E-books", "th": "อ่าน E-books ออนไลน์", "my": "အွန်လိုင်း E-book များဖတ်ရန်", "vi": "Đọc E-book trực tuyến", "zh": "在线电子书", "ja": "オンライン電子書籍", "ko": "온라인 전자책", "ms": "E-book Dalam Talian",
   },
