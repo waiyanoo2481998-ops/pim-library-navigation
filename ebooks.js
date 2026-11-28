@@ -29,7 +29,7 @@
       card.hidden = !show;
       if (show) visible += 1;
     });
-    count.textContent = `${visible} book${visible === 1 ? '' : 's'} shown`;
+    count.textContent = typeof t === 'function' ? t(visible === 1 ? 'ebook.count1' : 'ebook.count', { n: visible }) : `${visible} book${visible === 1 ? '' : 's'} shown`;
   }
 
   alphabet.addEventListener('click', event => {
