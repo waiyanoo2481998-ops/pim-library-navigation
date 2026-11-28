@@ -1503,7 +1503,31 @@ const STRINGS = {
     "ja": "同じページをスマートフォンで引き続き見るには、ページ下部の「スマートフォンで開く」を使ってください。",
     "ko": "같은 페이지를 휴대전화에서 계속 보려면 페이지 하단의 \"휴대전화에서 열기\"를 사용하세요.",
     "ms": "Gunakan \"Buka pada telefon anda\" di bahagian bawah mana-mana halaman untuk menyambung pada telefon anda di halaman yang sama.",
-  }
+  },
+
+  "ebook.title": {
+    "en": "Read Online E-books", "th": "อ่าน E-books ออนไลน์", "my": "အွန်လိုင်း E-book များဖတ်ရန်", "vi": "Đọc E-book trực tuyến", "zh": "在线电子书", "ja": "オンライン電子書籍", "ko": "온라인 전자책", "ms": "E-book Dalam Talian",
+  },
+  "ebook.lead": {
+    "en": "Choose a title and read it inside this page. Search by title or author, filter by the first letter, or choose a language.", "th": "เลือกชื่อเรื่องเพื่ออ่านในหน้านี้ ค้นหาตามชื่อหรือผู้แต่ง กรองด้วยตัวอักษรแรก หรือเลือกภาษา", "my": "ခေါင်းစဉ်တစ်ခုရွေးပြီး ဤစာမျက်နှာအတွင်း ဖတ်ပါ။ ခေါင်းစဉ် သို့မဟုတ် စာရေးသူဖြင့် ရှာပါ၊ ပထမစာလုံးဖြင့် စစ်ထုတ်ပါ သို့မဟုတ် ဘာသာစကားရွေးပါ။", "vi": "Chọn một tựa sách để đọc ngay trên trang này. Tìm theo tên hoặc tác giả, lọc theo chữ cái đầu hoặc chọn ngôn ngữ.", "zh": "选择书名并在此页面阅读。可按书名或作者搜索、按首字母筛选，或选择语言。", "ja": "タイトルを選んでこのページ内で読めます。タイトルまたは著者で検索し、頭文字や言語で絞り込めます。", "ko": "제목을 선택해 이 페이지에서 읽어 보세요. 제목이나 저자로 검색하고 첫 글자 또는 언어로 필터링할 수 있습니다.", "ms": "Pilih judul dan baca terus di halaman ini. Cari mengikut tajuk atau pengarang, tapis huruf pertama atau pilih bahasa.",
+  },
+  "ebook.noticeTitle": {
+    "en": "Copyright-safe reading collection", "th": "คอลเลกชันการอ่านที่ปลอดภัยด้านลิขสิทธิ์", "my": "မူပိုင်ခွင့်လုံခြုံသော စာဖတ်စုစည်းမှု", "vi": "Bộ sưu tập đọc an toàn về bản quyền", "zh": "版权安全阅读合集", "ja": "著作権に配慮した読書コレクション", "ko": "저작권을 고려한 읽기 모음", "ms": "Koleksi bacaan selamat hak cipta",
+  },
+  "ebook.notice": {
+    "en": "These public-domain titles open in a reader hosted inside this website. The editions are sourced from Standard Ebooks, a free public-domain collection.", "th": "หนังสือสาธารณสมบัติเหล่านี้เปิดในเครื่องอ่านภายในเว็บไซต์นี้ โดยใช้ฉบับจาก Standard Ebooks ซึ่งเป็นคอลเลกชันฟรี", "my": "ဤအများပိုင်စာအုပ်များကို ဤဝဘ်ဆိုက်အတွင်းရှိ စာဖတ်ကိရိယာဖြင့် ဖတ်နိုင်ပါသည်။ အခမဲ့အများပိုင်စုစည်းမှုဖြစ်သော Standard Ebooks မှ ရယူထားပါသည်။", "vi": "Các tựa sách thuộc phạm vi công cộng này mở trong trình đọc ngay trên website. Phiên bản được lấy từ Standard Ebooks, bộ sưu tập miễn phí.", "zh": "这些公版书籍将在本网站内的阅读器中打开，版本来自免费的 Standard Ebooks 公版书籍合集。", "ja": "これらのパブリックドメイン作品は、このサイト内のリーダーで開きます。無料のStandard Ebooksコレクションを使用しています。", "ko": "이 퍼블릭 도메인 도서는 이 웹사이트 안의 리더에서 열립니다. 무료 Standard Ebooks 컬렉션을 사용합니다.", "ms": "Judul domain awam ini dibuka dalam pembaca di dalam laman ini. Edisinya daripada koleksi percuma Standard Ebooks.",
+  },
+  "ebook.now": { "en": "NOW READING", "th": "กำลังอ่าน", "my": "ယခုဖတ်နေသည်", "vi": "ĐANG ĐỌC", "zh": "正在阅读", "ja": "読書中", "ko": "현재 읽는 중", "ms": "SEDANG MEMBACA" },
+  "ebook.close": { "en": "Close reader", "th": "ปิดเครื่องอ่าน", "my": "စာဖတ်ကိရိယာပိတ်ရန်", "vi": "Đóng trình đọc", "zh": "关闭阅读器", "ja": "リーダーを閉じる", "ko": "리더 닫기", "ms": "Tutup pembaca" },
+  "ebook.search": { "en": "Search books", "th": "ค้นหาหนังสือ", "my": "စာအုပ်များရှာရန်", "vi": "Tìm sách", "zh": "搜索图书", "ja": "本を検索", "ko": "도서 검색", "ms": "Cari buku" },
+  "ebook.language": { "en": "Language", "th": "ภาษา", "my": "ဘာသာစကား", "vi": "Ngôn ngữ", "zh": "语言", "ja": "言語", "ko": "언어", "ms": "Bahasa" },
+  "ebook.allLanguages": { "en": "All languages", "th": "ทุกภาษา", "my": "ဘာသာစကားအားလုံး", "vi": "Tất cả ngôn ngữ", "zh": "所有语言", "ja": "すべての言語", "ko": "모든 언어", "ms": "Semua bahasa" },
+  "ebook.read": { "en": "Read inside site ↗", "th": "อ่านในเว็บไซต์ ↗", "my": "ဝဘ်ဆိုက်အတွင်းဖတ်ရန် ↗", "vi": "Đọc ngay trên trang ↗", "zh": "在网站内阅读 ↗", "ja": "サイト内で読む ↗", "ko": "사이트에서 읽기 ↗", "ms": "Baca dalam laman ↗" },
+  "ebook.count": { "en": "{n} books shown", "th": "แสดง {n} เล่ม", "my": "စာအုပ် {n} အုပ် ပြထားသည်", "vi": "Hiển thị {n} cuốn sách", "zh": "显示 {n} 本书", "ja": "{n}冊を表示", "ko": "{n}권 표시", "ms": "{n} buku dipaparkan" },
+  "ebook.select": { "en": "Select a book", "th": "เลือกหนังสือ", "my": "စာအုပ်ရွေးပါ", "vi": "Chọn sách", "zh": "选择书籍", "ja": "本を選択", "ko": "책 선택", "ms": "Pilih buku" },
+  "ebook.fallback": { "en": "If the reader does not load,", "th": "หากเครื่องอ่านไม่โหลด", "my": "စာဖတ်ကိရိယာ မဖွင့်ပါက", "vi": "Nếu trình đọc không tải được", "zh": "如果阅读器无法加载", "ja": "リーダーが読み込まれない場合", "ko": "리더가 로드되지 않으면", "ms": "Jika pembaca tidak dimuatkan" },
+  "ebook.openTab": { "en": "open this book in a new tab", "th": "เปิดหนังสือเล่มนี้ในแท็บใหม่", "my": "ဤစာအုပ်ကို tab အသစ်တွင်ဖွင့်ရန်", "vi": "mở sách này trong tab mới", "zh": "在新标签页中打开此书", "ja": "この本を新しいタブで開く", "ko": "새 탭에서 이 책 열기", "ms": "buka buku ini dalam tab baharu" },
+  "ebook.count1": { "en": "1 book shown", "th": "แสดง 1 เล่ม", "my": "စာအုပ် ၁ အုပ် ပြထားသည်", "vi": "Hiển thị 1 cuốn sách", "zh": "显示 1 本书", "ja": "1冊を表示", "ko": "1권 표시", "ms": "1 buku dipaparkan" },
 };
 
 const LANGS = ['en', 'th', 'my', 'vi', 'zh', 'ja', 'ko', 'ms'];
