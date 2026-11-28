@@ -27,6 +27,86 @@
     {
       "path": "/ebooks.html",
       "title": "Read Online E-books"
+    },
+    {
+      "path": "/alice.html",
+      "title": "Alice’s Adventures in Wonderland"
+    },
+    {
+      "path": "/dracula.html",
+      "title": "Dracula"
+    },
+    {
+      "path": "/dream-of-the-red-chamber.html",
+      "title": "Dream of the Red Chamber (Honglou Meng) · PIM Library"
+    },
+    {
+      "path": "/frankenstein.html",
+      "title": "Frankenstein"
+    },
+    {
+      "path": "/gatsby.html",
+      "title": "The Great Gatsby"
+    },
+    {
+      "path": "/kokoro.html",
+      "title": "Kokoro · PIM Library"
+    },
+    {
+      "path": "/lay-kyun-yan.html",
+      "title": "Lay Kyun Yan Aung Phaung-Daw-Oo Pagoda"
+    },
+    {
+      "path": "/luc-van-tien.html",
+      "title": "Luc Van Tien · PIM Library"
+    },
+    {
+      "path": "/mahathatipatthana.html",
+      "title": "Mahathatipatthana Thote Ahnit-Chote"
+    },
+    {
+      "path": "/moby.html",
+      "title": "Moby Dick"
+    },
+    {
+      "path": "/nirat-tang-tang.html",
+      "title": "Prachum Klon Nirat Tang Tang · PIM Library"
+    },
+    {
+      "path": "/pride.html",
+      "title": "Pride and Prejudice"
+    },
+    {
+      "path": "/ramakien.html",
+      "title": "Ramakien · PIM Library"
+    },
+    {
+      "path": "/rashomon.html",
+      "title": "Rashomon · PIM Library"
+    },
+    {
+      "path": "/sa-ote-thayka.html",
+      "title": "Sa-Ote Thayka Thotapan"
+    },
+    {
+      "path": "/sherlock.html",
+      "title": "The Adventures of Sherlock Holmes"
+    },
+    {
+      "path": "/tale.html",
+      "title": "A Tale of Two Cities"
+    },
+    {
+      "path": "/truyen-kieu.html",
+      "title": "The Tale of Kieu (Truyen Kieu) · PIM Library"
+    },
+    {
+      "path": "/water-margin-v1.html",
+      "title": "Water Margin (Shuihu Zhuan) · Volume 1 · PIM Library"
+    },
+    {
+      "path": "/yahantar-tot-ee.html",
+      "title": "Yahantar-tot-ee Aung-Dagun"
     }
   ]
 }
