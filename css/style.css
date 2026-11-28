@@ -630,6 +630,10 @@ select.filter-chip { padding-right: 0.5rem; width: auto; max-width: 9rem; text-o
 .avail.borrowed { color: var(--borrowed); }
 .avail.borrowed::before { background: #c0c5c0; }
 .book-author { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.92rem; }
+.book-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.25rem; }
+.book-badge { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 0.18rem 0.48rem; color: var(--muted); font-size: 0.68rem; font-weight: 800; line-height: 1.1; }
+.book-badge.book-no { color: var(--green-700); border-color: var(--green-500); background: var(--sage-soft); }
+.book-badge.format { color: var(--red); border-color: rgba(164, 81, 53, 0.35); }
 .book-number { margin: 0; font-size: 0.86rem; font-weight: 800; color: var(--green-700); }
 
 .book-where {
@@ -646,6 +650,7 @@ select.filter-chip { padding-right: 0.5rem; width: auto; max-width: 9rem; text-o
 .book-area { margin: 0; font-size: 0.82rem; color: var(--muted); }
 .book-call { margin: 0.2rem 0 0; font-family: ui-monospace, Menlo, monospace; font-size: 0.78rem; color: var(--muted); }
 .book .book-actions { justify-content: flex-end; align-items: center; gap: 1rem; padding-top: 0.6rem; }
+.book .read-online { position: relative; z-index: 1; text-decoration: none; }
 .text-link { font-weight: 800; text-decoration: none; color: var(--green-700); white-space: nowrap; }
 .text-link span { display: inline-block; transition: transform 0.2s ease; }
 .text-link:hover span { transform: translateX(3px); }
