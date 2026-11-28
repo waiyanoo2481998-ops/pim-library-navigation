@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book Import · PIM Library Navigation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,700&family=Nunito:wght@400;600;700;800&family=Noto+Sans+Thai:wght@400;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/import.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/pim-logo.png" alt="Panyapiwat Institute of Management" width="48" height="47"><span class="brand-text">PIM <span class="accent">Library</span><span class="brand-extra"> Navigation</span></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="map.html">Map</a>
+        <a href="guide.html">Guide</a>
+        <a class="reserve-link" href="https://elibrary.pim.ac.th/rr/auth/login/?next=/rr/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h5"/></svg><span data-i18n="nav.reserve">Reserve</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container import-page">
+    <p class="eyebrow">ADMIN DATA TOOL</p>
+    <h1>စာအုပ်စာရင်း ထည့်ရန်</h1>
+    <p class="lead">eLibrary က export လုပ်ထားတဲ့ CSV ဖိုင်ကို upload လုပ်ပါ။ Call Number, category နဲ့ availability ကို ပြင်ဆင်ပြီး website သုံးတဲ့ <code>books.json</code> ဖိုင်ကို ထုတ်ပေးပါမယ်။</p>
+
+    <section class="import-card">
+      <div class="import-step"><span>1</span><div><h2>CSV ဖိုင်ရွေးပါ</h2><p>Excel မှာ <strong>Save As → CSV UTF-8</strong> လုပ်ထားတဲ့ဖိုင်ကို ရွေးပါ။</p></div></div>
+      <label class="file-drop" for="csv-file"><strong>CSV ဖိုင် upload လုပ်ရန်</strong><span id="file-name">ဖိုင်မရွေးရသေးပါ</span><input id="csv-file" type="file" accept=".csv,text/csv"></label>
+      <details class="format-help"><summary>CSV column ပုံစံကြည့်ရန်</summary><p>အနည်းဆုံး <code>Title</code> နဲ့ <code>Call Number</code> ပါရပါမယ်။ အသုံးဝင်တဲ့ column တွေက <code>Author</code>, <code>Category</code>, <code>Available</code>, <code>ISBN</code>, <code>Barcode</code>, <code>Catalogue URL</code>, <code>Shelf</code>, <code>Row</code>, <code>Column</code> ဖြစ်ပါတယ်။</p><button class="btn btn-small" id="template-btn" type="button">Template CSV download</button></details>
+    </section>
+
+    <section class="import-card" id="mapping-card" hidden>
+      <div class="import-step"><span>2</span><div><h2>Column mapping စစ်ပါ</h2><p>တွေ့ထားတဲ့ column တွေကို အလိုအလျောက်ချိတ်ထားပါတယ်။ မမှန်ရင် dropdown ကနေ ပြောင်းပါ။</p></div></div>
+      <div class="mapping-grid" id="mapping"></div>
+    </section>
+
+    <section class="import-card" id="preview-card" hidden>
+      <div class="import-step"><span>3</span><div><h2>Preview ကြည့်ပြီး JSON ထုတ်ပါ</h2><p id="summary"></p></div></div>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Title</th><th>Author</th><th>Call Number</th><th>Category / Zone</th><th>Availability</th></tr></thead><tbody id="preview"></tbody></table></div>
+      <div class="import-actions"><button class="btn btn-primary" id="download-btn" type="button">books.json download</button><button class="btn btn-outline" id="reset-btn" type="button">Reset</button></div>
+      <p class="import-note"><strong>နောက်ဆုံးအဆင့်:</strong> download ရလာတဲ့ <code>books.json</code> ကို project ရဲ့ <code>data/books.json</code> နေရာမှာ အစားထိုးပါ။ Shelf/Row/Column မပါသေးတဲ့စာအုပ်တွေကို နောက်မှ map page မှာ ထပ်ဖြည့်နိုင်ပါတယ်။</p>
+    </section>
+    <p class="back-link"><a href="search.html">← Search ကိုပြန်သွားရန်</a></p>
+  </main>
+  <footer class="site-footer"><div class="container">PIM Library Navigation · Book import tool</div></footer>
+  <script src="js/import.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

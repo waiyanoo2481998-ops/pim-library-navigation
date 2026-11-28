@@ -1,0 +1,26 @@
+# PIM Library Navigation Clone
+
+- [x] Reproduce the original Home, Search, Map, and Guide pages with the same page structure and navigation.
+  - Acceptance: all four pages load from local project routes and share the original header, navigation, language controls, and footer layout.
+- [x] Reproduce the responsive visual styling, typography, color palette, navigation, and footer layout.
+  - Acceptance: desktop and mobile layouts preserve the original spacing, typography, colors, controls, cards, and responsive behavior.
+- [x] Implement book search by title or author.
+  - Acceptance: typing a query filters the book results without a page reload and preserves URL state.
+- [x] Implement Area, A–Z, availability, and shelf filters.
+  - Acceptance: each filter updates the result count and visible books, and the back-to-search flow restores the filter state.
+- [x] Display book area, shelf, row, column, call number, and availability.
+  - Acceptance: book cards show the same location and status details as the original data-driven interface.
+- [x] Implement the library floor plan with area/book selection and entrance route display.
+  - Acceptance: map page shows the floor plan, selectable areas/books, highlighted location, and route from the entrance.
+- [x] Load books, areas, shelves, and map data from JSON files.
+  - Acceptance: local JSON files are fetched by the client and missing-data errors are handled visibly.
+- [x] Implement English and Thai language switching.
+  - Acceptance: the visible interface text switches between English and Thai using the same persisted language behavior.
+- [x] Implement QR code opening for the current page/map selection.
+  - Acceptance: the QR control renders a QR code for the current URL and works on desktop without affecting mobile layout.
+- [x] Deliver a runnable static preview with a synchronized route manifest.
+  - Acceptance: the configured preview serves `/manus-routes.json`, all declared pages return successfully, and the project has a checkpoint-ready build configuration.
+- [x] Provide a convenient category-by-category book import workflow.
+  - Acceptance: `/import.html` accepts CSV/UTF-8 exports, maps title/author/call number/category/status and optional ISBN/barcode/shelf fields, previews the records, maps categories to zones, and downloads compatible `books.json` data.
+- [x] Add a cover image to every demo book record.
+  - Acceptance: all 105 demo records reference a usable local or managed cover image, with no record left on the placeholder cover.
