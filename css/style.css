@@ -1219,6 +1219,10 @@ button.text-link { font: inherit; font-weight: 700; background: none; border: 0;
 }
 
 .qr-places { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.guide-qr { margin-top: 1rem; display: grid; justify-items: center; gap: .35rem; }
+.guide-qr-code { width: 144px; min-height: 144px; padding: .45rem; background: #fff; border-radius: 10px; box-shadow: 0 5px 18px rgba(18, 58, 36, .14); }
+.guide-qr-code img, .guide-qr-code canvas, .guide-qr-code svg { display: block; width: 144px !important; height: 144px !important; }
+.guide-qr code { color: var(--muted); font-size: .72rem; overflow-wrap: anywhere; text-align: center; }
 
 /* Responsive */
 @media (max-width: 800px) {
