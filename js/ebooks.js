@@ -57,10 +57,13 @@
 
   function openBook(button) {
     // iOS Safari does not reliably render a PDF nested inside an iframe.
-    // Open the same-site PDF directly on narrow screens so the native mobile
-    // document reader can display it, while desktop keeps the in-page reader.
-    if (button.dataset.mobileUrl && window.matchMedia('(max-width: 700px)').matches) {
-      window.location.href = button.dataset.mobileUrl;
+    // Use the local canvas reader on phones so the book stays inside this site.
+    const isPhone = window.matchMedia('(max-width: 700px)').matches || /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    if (button.dataset.mobileUrl && isPhone) {
+      const readerUrl = new URL('mobile-ebook-reader.html', window.location.href);
+      readerUrl.searchParams.set('pdf', button.dataset.mobileUrl);
+      readerUrl.searchParams.set('title', button.dataset.title || 'Reading Ebook');
+      window.location.href = readerUrl.href;
       return;
     }
     readerTitle.textContent = button.dataset.title;
