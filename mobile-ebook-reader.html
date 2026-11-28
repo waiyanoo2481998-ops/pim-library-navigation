@@ -35,7 +35,7 @@
     <div id="reader-message" class="reader-message">Loading the book inside the website…</div>
     <div id="ebook-pages"></div>
   </main>
-  <script src="vendor/pdf.min.js"></script>
+  <script src="pdf.min.js"></script>
   <script>
     (() => {
       const params = new URLSearchParams(location.search);
@@ -51,7 +51,7 @@
       let currentPage = 1;
       titleNode.textContent = title;
       document.title = title + ' · PIM Library';
-      pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdf.worker.min.js';
       function updateControls() {
         pageLabel.textContent = pdf ? `${currentPage} / ${pdf.numPages}` : 'Loading…';
         previous.disabled = !pdf || currentPage <= 1;
