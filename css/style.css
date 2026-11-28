@@ -1314,6 +1314,12 @@ html[data-theme="dark"] .theme-toggle { color: var(--text); background: rgba(255
 .theme-toggle:hover { background: rgba(255,255,255,.2); }
 @media (max-width: 640px) { .theme-toggle { padding: .25rem .5rem; font-size: .7rem; } }
 
+.nav-ebook-short { display: none; }
+@media (max-width: 640px) {
+  .nav .ebook-link .nav-ebook-full { display: none; }
+  .nav .ebook-link .nav-ebook-short { display: inline; font-size: 0.68rem; }
+}
+
 .nav .reserve-link { color: var(--accent); }
 .nav .reserve-link svg { stroke: currentColor; }
 
