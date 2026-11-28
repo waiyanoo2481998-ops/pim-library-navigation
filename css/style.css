@@ -1391,3 +1391,51 @@ html[data-theme="dark"] .theme-toggle { color: var(--text); background: rgba(255
   .reader-heading { gap: 0.65rem; }
   .reader-heading .btn { width: 100%; justify-content: center; }
 }
+
+
+/* E-books light mode surfaces: reduce stark white blocks while preserving readable contrast. */
+html:not([data-theme="dark"]) .ebook-tools {
+  background: #edf4e2;
+  border-color: #cbdcaf;
+  box-shadow: 0 4px 16px rgba(45, 83, 48, .09);
+}
+html:not([data-theme="dark"]) .ebook-tools input,
+html:not([data-theme="dark"]) .ebook-tools select {
+  background: #f1f6e8;
+  border-color: #c3d29f;
+}
+html:not([data-theme="dark"]) .ebook-card {
+  background: #f1f6e8;
+  border: 1px solid #d4dfc0;
+  box-shadow: 0 3px 12px rgba(45, 83, 48, .07);
+}
+html:not([data-theme="dark"]) .ebook-card:hover {
+  border-color: #a9c96b;
+  box-shadow: 0 6px 18px rgba(45, 83, 48, .12);
+}
+html:not([data-theme="dark"]) .letter-btn {
+  background: #eef5e3;
+  border-color: #cbdcaf;
+  color: #2f5d34;
+}
+html:not([data-theme="dark"]) .letter-btn:hover,
+html:not([data-theme="dark"]) .letter-btn.is-active {
+  background: #5c8c3e;
+  border-color: #5c8c3e;
+  color: #fff;
+}
+html:not([data-theme="dark"]) .ebook-reader {
+  background: #edf4e2;
+  border-color: #8fb35c;
+  box-shadow: 0 8px 24px rgba(45, 83, 48, .12);
+}
+html:not([data-theme="dark"]) .ebook-reader iframe {
+  background: #fffdf7;
+  border-color: #cbdcaf;
+}
+@media (max-width: 600px) {
+  html:not([data-theme="dark"]) .ebook-tools { padding: .85rem; }
+  html:not([data-theme="dark"]) .ebook-card { padding: .85rem; }
+  html:not([data-theme="dark"]) .ebook-grid { gap: .7rem; }
+  html:not([data-theme="dark"]) .ebook-reader { padding: .75rem; }
+}
