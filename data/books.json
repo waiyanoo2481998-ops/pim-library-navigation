@@ -763,11 +763,12 @@
     "callNumber": "HG222.3 .H68 2020",
     "zone": 2,
     "available": true,
-    "cover": "images/covers/book-50.jpg",
+    "cover": "search-cover-50.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-050",
     "codeNo": "HG222.3 .H68 2020",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 51,
@@ -776,14 +777,15 @@
     "callNumber": "PR4034 .P7 1813",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-51.jpg",
+    "cover": "search-cover-51.svg",
     "catalogueUrl": "#",
     "shelf": "S7",
     "row": 2,
     "column": 1,
     "bookNo": "BK-051",
     "codeNo": "PR4034 .P7 1813",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 52,
@@ -792,14 +794,15 @@
     "callNumber": "BF698.35 .I59 C35 2012",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-52.jpg",
+    "cover": "search-cover-52.svg",
     "catalogueUrl": "#",
     "shelf": "S4",
     "row": 5,
     "column": 1,
     "bookNo": "BK-052",
     "codeNo": "BF698.35 .I59 C35 2012",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 53,
@@ -808,14 +811,15 @@
     "callNumber": "PR6013 .R44 Q5 1955",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-53.jpg",
+    "cover": "search-cover-53.svg",
     "catalogueUrl": "#",
     "shelf": "S7",
     "row": 4,
     "column": 1,
     "bookNo": "BK-053",
     "codeNo": "PR6013 .R44 Q5 1955",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 54,
@@ -855,14 +859,15 @@
     "callNumber": "HG179 .K565 1997",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-56.jpg",
+    "cover": "search-cover-56.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 3,
     "column": 3,
     "bookNo": "BK-056",
     "codeNo": "HG179 .K565 1997",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 57,
@@ -871,14 +876,15 @@
     "callNumber": "HD62.5 .F75 2010",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-57.jpg",
+    "cover": "search-cover-57.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 1,
     "column": 3,
     "bookNo": "BK-057",
     "codeNo": "HD62.5 .F75 2010",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 58,
@@ -921,14 +927,15 @@
     "callNumber": "GN281 .H37 2015",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-60.jpg",
+    "cover": "search-cover-60.svg",
     "catalogueUrl": "#",
     "shelf": "S5",
     "row": 4,
     "column": 1,
     "bookNo": "BK-060",
     "codeNo": "GN281 .H37 2015",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 61,
@@ -937,14 +944,15 @@
     "callNumber": "HD57.7 .S543 2009",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-61.jpg",
+    "cover": "search-cover-61.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 1,
     "column": 1,
     "bookNo": "BK-061",
     "codeNo": "HD57.7 .S543 2009",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 62,
@@ -953,14 +961,15 @@
     "callNumber": "BF441 .K238 2011",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-62.jpg",
+    "cover": "search-cover-62.svg",
     "catalogueUrl": "#",
     "shelf": "S4",
     "row": 1,
     "column": 3,
     "bookNo": "BK-062",
     "codeNo": "BF441 .K238 2011",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 63,
@@ -969,14 +978,15 @@
     "callNumber": "PS3562 .E353 T6 1960",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-63.jpg",
+    "cover": "search-cover-63.svg",
     "catalogueUrl": "#",
     "shelf": "S8",
     "row": 3,
     "column": 3,
     "bookNo": "BK-063",
     "codeNo": "PS3562 .E353 T6 1960",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 64,
@@ -985,14 +995,15 @@
     "callNumber": "BF789 .D4 A43 1997",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-64.jpg",
+    "cover": "search-cover-64.svg",
     "catalogueUrl": "#",
     "shelf": "S5",
     "row": 1,
     "column": 3,
     "bookNo": "BK-064",
     "codeNo": "BF789 .D4 A43 1997",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 65,
@@ -1001,11 +1012,12 @@
     "callNumber": "LB1060 .Y68 2019",
     "zone": 2,
     "available": true,
-    "cover": "images/covers/book-65.jpg",
+    "cover": "search-cover-65.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-065",
     "codeNo": "LB1060 .Y68 2019",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 66,
@@ -1014,14 +1026,15 @@
     "callNumber": "PR6019 .O9 U4 1922",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-66.jpg",
+    "cover": "search-cover-66.svg",
     "catalogueUrl": "#",
     "shelf": "S7",
     "row": 4,
     "column": 3,
     "bookNo": "BK-066",
     "codeNo": "PR6019 .O9 U4 1922",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 67,
@@ -1030,14 +1043,15 @@
     "callNumber": "HX811 1516 .E5",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-67.jpg",
+    "cover": "search-cover-67.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 5,
     "column": 1,
     "bookNo": "BK-067",
     "codeNo": "HX811 1516 .E5",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 68,
@@ -1046,14 +1060,15 @@
     "callNumber": "BF441 .L49 2016",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-68.jpg",
+    "cover": "search-cover-68.svg",
     "catalogueUrl": "#",
     "shelf": "S4",
     "row": 2,
     "column": 1,
     "bookNo": "BK-068",
     "codeNo": "BF441 .L49 2016",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 69,
@@ -1062,11 +1077,12 @@
     "callNumber": "PS3608 .O623 V47 2018",
     "zone": 2,
     "available": true,
-    "cover": "images/covers/book-69.jpg",
+    "cover": "search-cover-69.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-069",
     "codeNo": "PS3608 .O623 V47 2018",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 70,
@@ -1075,14 +1091,15 @@
     "callNumber": "PZ7 .C21476 V4 1969",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-70.jpg",
+    "cover": "search-cover-70.svg",
     "catalogueUrl": "#",
     "shelf": "S8",
     "row": 4,
     "column": 3,
     "bookNo": "BK-070",
     "codeNo": "PZ7 .C21476 V4 1969",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 71,
@@ -1091,14 +1108,15 @@
     "callNumber": "PZ7 .W6673 V4 1922",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-71.jpg",
+    "cover": "search-cover-71.svg",
     "catalogueUrl": "#",
     "shelf": "S8",
     "row": 5,
     "column": 1,
     "bookNo": "BK-071",
     "codeNo": "PZ7 .W6673 V4 1922",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 72,
@@ -1107,11 +1125,12 @@
     "callNumber": "PS3615 .W43 W44 2018",
     "zone": 2,
     "available": false,
-    "cover": "images/covers/book-72.jpg",
+    "cover": "search-cover-72.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-072",
     "codeNo": "PS3615 .W43 W44 2018",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 73,
@@ -1120,11 +1139,12 @@
     "callNumber": "PG3366 .V6 1869",
     "zone": 4,
     "available": true,
-    "cover": "images/covers/book-73.jpg",
+    "cover": "search-cover-73.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-073",
     "codeNo": "PG3366 .V6 1869",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 74,
@@ -1133,14 +1153,15 @@
     "callNumber": "PR4172 .W7 1847",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-74.jpg",
+    "cover": "search-cover-74.svg",
     "catalogueUrl": "#",
     "shelf": "S7",
     "row": 3,
     "column": 1,
     "bookNo": "BK-074",
     "codeNo": "PR4172 .W7 1847",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 75,
@@ -1149,14 +1170,15 @@
     "callNumber": "PS3553 .A655 X46 1991",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-75.jpg",
+    "cover": "search-cover-75.svg",
     "catalogueUrl": "#",
     "shelf": "S8",
     "row": 2,
     "column": 3,
     "bookNo": "BK-075",
     "codeNo": "PS3553 .A655 X46 1991",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 76,
@@ -1165,14 +1187,15 @@
     "callNumber": "PN6728 .X2 C53",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-76.jpg",
+    "cover": "search-cover-76.svg",
     "catalogueUrl": "#",
     "shelf": "S7",
     "row": 1,
     "column": 1,
     "bookNo": "BK-076",
     "codeNo": "PN6728 .X2 C53",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 77,
@@ -1181,11 +1204,12 @@
     "callNumber": "QA76.76 .H94 H34 2004",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-77.jpg",
+    "cover": "search-cover-77.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-077",
     "codeNo": "QA76.76 .H94 H34 2004",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 78,
@@ -1194,14 +1218,15 @@
     "callNumber": "BF441 .M38 2011",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-78.jpg",
+    "cover": "search-cover-78.svg",
     "catalogueUrl": "#",
     "shelf": "S4",
     "row": 2,
     "column": 3,
     "bookNo": "BK-078",
     "codeNo": "BF441 .M38 2011",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 79,
@@ -1210,11 +1235,12 @@
     "callNumber": "HG179 .D624 2018",
     "zone": 2,
     "available": true,
-    "cover": "images/covers/book-79.jpg",
+    "cover": "search-cover-79.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-079",
     "codeNo": "HG179 .D624 2018",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 80,
@@ -1223,14 +1249,15 @@
     "callNumber": "PN6175 .W35 2005",
     "zone": 9,
     "available": false,
-    "cover": "images/covers/book-80.jpg",
+    "cover": "search-cover-80.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 5,
     "column": 3,
     "bookNo": "BK-080",
     "codeNo": "PN6175 .W35 2005",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 81,
@@ -1239,14 +1266,15 @@
     "callNumber": "HD62.5 .T525 2014",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-81.jpg",
+    "cover": "search-cover-81.svg",
     "catalogueUrl": "#",
     "shelf": "S6",
     "row": 2,
     "column": 3,
     "bookNo": "BK-081",
     "codeNo": "HD62.5 .T525 2014",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 82,
@@ -1255,14 +1283,15 @@
     "callNumber": "CT275 .P648 A3 1974",
     "zone": 9,
     "available": true,
-    "cover": "images/covers/book-82.jpg",
+    "cover": "search-cover-82.svg",
     "catalogueUrl": "#",
     "shelf": "S5",
     "row": 2,
     "column": 3,
     "bookNo": "BK-082",
     "codeNo": "CT275 .P648 A3 1974",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 83,
@@ -1271,11 +1300,12 @@
     "callNumber": "PQ9698.13 .O3546 Z3413 2005",
     "zone": 4,
     "available": true,
-    "cover": "images/covers/book-83.jpg",
+    "cover": "search-cover-83.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-083",
     "codeNo": "PQ9698.13 .O3546 Z3413 2005",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 84,
@@ -1284,11 +1314,12 @@
     "callNumber": "PA5610 .K39 V5813 1952",
     "zone": 4,
     "available": false,
-    "cover": "images/covers/book-84.jpg",
+    "cover": "search-cover-84.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-084",
     "codeNo": "PA5610 .K39 V5813 1952",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 85,
@@ -1400,11 +1431,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-91.jpg",
+    "cover": "search-cover-91.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-091",
     "codeNo": "HD62.5 .R453 2011",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 92,
@@ -1414,11 +1446,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-92.jpg",
+    "cover": "search-cover-92.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-092",
     "codeNo": "HD57.7 .C645 2001",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 93,
@@ -1428,11 +1461,12 @@
     "category": "Business",
     "zone": 10,
     "available": false,
-    "cover": "images/covers/book-93.jpg",
+    "cover": "search-cover-93.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-093",
     "codeNo": "HD58.8 .C475 1997",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 94,
@@ -1442,11 +1476,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-94.jpg",
+    "cover": "search-cover-94.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-094",
     "codeNo": "HD57.7 .S546 2009",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 95,
@@ -1456,11 +1491,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-95.jpg",
+    "cover": "search-cover-95.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-095",
     "codeNo": "HD695 .C68 1989",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 96,
@@ -1470,11 +1506,12 @@
     "category": "Business",
     "zone": 10,
     "available": false,
-    "cover": "images/covers/book-96.jpg",
+    "cover": "search-cover-96.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-096",
     "codeNo": "HG179 .K565 1997",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 97,
@@ -1484,11 +1521,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-97.jpg",
+    "cover": "search-cover-97.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-097",
     "codeNo": "BF441 .K34 2011",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 98,
@@ -1498,11 +1536,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-98.jpg",
+    "cover": "search-cover-98.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-098",
     "codeNo": "HD31 .D335 2017",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 99,
@@ -1512,11 +1551,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-99.jpg",
+    "cover": "search-cover-99.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-099",
     "codeNo": "HD58.9 .D64 2018",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 100,
@@ -1526,11 +1566,12 @@
     "category": "Business",
     "zone": 10,
     "available": false,
-    "cover": "images/covers/book-100.jpg",
+    "cover": "search-cover-100.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-100",
     "codeNo": "HD62.5 .H67 2014",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 101,
@@ -1540,11 +1581,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-101.jpg",
+    "cover": "search-cover-101.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-101",
     "codeNo": "HM1146 .C53 2009",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 102,
@@ -1554,11 +1596,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-102.jpg",
+    "cover": "search-cover-102.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-102",
     "codeNo": "HF5823 .B47 2013",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 103,
@@ -1568,11 +1611,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-103.jpg",
+    "cover": "search-cover-103.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-103",
     "codeNo": "HD62.5 .M66 2014",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 104,
@@ -1582,11 +1626,12 @@
     "category": "Business",
     "zone": 10,
     "available": false,
-    "cover": "images/covers/book-104.jpg",
+    "cover": "search-cover-104.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-104",
     "codeNo": "HD62.6 .C645 1994",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 105,
@@ -1596,11 +1641,12 @@
     "category": "Business",
     "zone": 10,
     "available": true,
-    "cover": "images/covers/book-105.jpg",
+    "cover": "search-cover-105.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-105",
     "codeNo": "HD30.28 .R86 2011",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 106,
@@ -1610,11 +1656,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-91.jpg",
+    "cover": "search-cover-106.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-106",
     "codeNo": "HD28 .H37",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 107,
@@ -1624,11 +1671,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-92.jpg",
+    "cover": "search-cover-107.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-107",
     "codeNo": "HD28 .M45",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 108,
@@ -1638,11 +1686,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": false,
-    "cover": "images/covers/book-93.jpg",
+    "cover": "search-cover-108.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-108",
     "codeNo": "HF5801 .J6",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 109,
@@ -1652,11 +1701,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-94.jpg",
+    "cover": "search-cover-109.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-109",
     "codeNo": "HG1 .J6",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 110,
@@ -1666,11 +1716,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-95.jpg",
+    "cover": "search-cover-110.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-110",
     "codeNo": "HD28 .A36",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 111,
@@ -1680,11 +1731,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": false,
-    "cover": "images/covers/book-96.jpg",
+    "cover": "search-cover-111.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-111",
     "codeNo": "HF5001 .J6",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 112,
@@ -1694,11 +1746,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-97.jpg",
+    "cover": "search-cover-112.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-112",
     "codeNo": "HD28 .A75",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 113,
@@ -1708,11 +1761,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-98.jpg",
+    "cover": "search-cover-113.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-113",
     "codeNo": "G1 .N27",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 114,
@@ -1722,11 +1776,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": false,
-    "cover": "images/covers/book-99.jpg",
+    "cover": "search-cover-114.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-114",
     "codeNo": "AP2 .T37",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 115,
@@ -1736,11 +1791,12 @@
     "category": "Area 6 Demo Journal",
     "zone": 6,
     "available": true,
-    "cover": "images/covers/book-100.jpg",
+    "cover": "search-cover-115.svg",
     "catalogueUrl": "#",
     "bookNo": "BK-115",
     "codeNo": "HC10 .E2",
-    "format": "Printed Book"
+    "format": "Printed Book",
+    "coverSource": "local generated cover for Book Search display"
   },
   {
     "id": 116,
