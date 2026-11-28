@@ -30,6 +30,20 @@
     <p class="lead" data-i18n="ebook.lead">Choose a title and read it inside this page. Search by title or author, filter by the first letter, or choose a language.</p>
     <div class="notice-card"><strong data-i18n="ebook.noticeTitle">Copyright-safe reading collection</strong><br><span data-i18n="ebook.notice">These public-domain titles open in a reader hosted inside this website. The editions are sourced from Standard Ebooks, a free public-domain collection.</span></div>
 
+    <section class="ebook-login" id="ebook-login" hidden aria-labelledby="ebook-login-title">
+      <div class="ebook-login-card">
+        <span class="eyebrow" data-i18n="ebook.loginEyebrow">PIM STUDENT ACCESS · DEMO</span>
+        <h2 id="ebook-login-title" data-i18n="ebook.loginTitle">Sign in to read online</h2>
+        <p data-i18n="ebook.loginLead">This school-project demo lets any Student ID and password continue. No real PIM account is checked.</p>
+        <div class="demo-warning" role="note"><strong data-i18n="ebook.demoLabel">Demo only</strong><span data-i18n="ebook.demoWarning">Do not enter a real PIM password. Use sample details such as student01 and demo123.</span></div>
+        <form id="ebook-login-form">
+          <label><span data-i18n="ebook.studentId">Student ID</span><input id="ebook-student-id" name="studentId" autocomplete="username" data-i18n-placeholder="ebook.studentPh" placeholder="e.g. student01"></label>
+          <label><span data-i18n="ebook.password">Password</span><input id="ebook-password" name="password" type="password" autocomplete="current-password" data-i18n-placeholder="ebook.passwordPh" placeholder="Any demo password"></label>
+          <div class="ebook-login-actions"><button class="btn" type="submit" data-i18n="ebook.login">Continue to E-books</button><button class="btn btn-ghost" id="cancel-ebook-login" type="button" data-i18n="ebook.cancel">Cancel</button></div>
+        </form>
+      </div>
+    </section>
+
     <section class="ebook-reader" id="ebook-reader" hidden aria-label="Online book reader" data-i18n-aria-label="ebook.readerAria">
       <div class="reader-heading"><div><span class="eyebrow" data-i18n="ebook.now">NOW READING</span><h2 id="ebook-reader-title" data-i18n="ebook.select">Select a book</h2></div><button class="btn btn-ghost" id="close-ebook-reader" type="button" data-i18n="ebook.close">Close reader</button></div>
       <iframe id="ebook-frame" title="Online e-book reader" data-i18n-title="ebook.readerTitle" src="about:blank" loading="lazy"></iframe>
