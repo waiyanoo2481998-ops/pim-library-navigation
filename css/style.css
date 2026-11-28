@@ -1348,3 +1348,32 @@ html[data-theme="dark"] .theme-toggle { color: var(--text); background: rgba(255
   .reader-heading { align-items: flex-start; flex-direction: column; }
   .ebook-reader iframe { min-height: 600px; }
 }
+
+
+/* E-books phone layout: keep controls readable and cards easy to tap. */
+@media (max-width: 600px) {
+  .container { padding-inline: 12px; }
+  .site-header .container { gap: 0.55rem; padding-top: 0.55rem; padding-bottom: 0.55rem; }
+  .brand { width: 100%; font-size: 1.05rem; }
+  .brand img { width: 40px; }
+  .nav { width: 100%; margin-left: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.15rem; }
+  .nav a { padding: 0.4rem 0.15rem; text-align: center; font-size: 0.72rem; white-space: nowrap; }
+  .lang-switch { position: absolute; top: 0.55rem; right: 12px; }
+  .ebook-page { padding-top: 0.8rem; }
+  .ebook-page h1 { font-size: clamp(1.8rem, 9vw, 2.35rem); }
+  .ebook-tools { padding: 0.8rem; }
+  .ebook-tool-row { display: grid; grid-template-columns: 1fr; gap: 0.7rem; }
+  .ebook-search, .ebook-tool-row label, .ebook-tool-row input, .ebook-tool-row select { width: 100%; }
+  .ebook-count { width: auto; }
+  .alphabet { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.35rem; scrollbar-width: thin; }
+  .letter-btn { flex: 0 0 34px; min-width: 34px; min-height: 38px; }
+  .ebook-grid { grid-template-columns: 1fr; gap: 0.8rem; }
+  .ebook-card { gap: 0.75rem; padding: 0.8rem; }
+  .ebook-card img { width: 74px; }
+  .ebook-card h2 { font-size: 1rem; }
+  .ebook-card .btn { min-height: 42px; }
+  .ebook-reader { padding: 0.7rem; margin-inline: 0; }
+  .ebook-reader iframe { min-height: 68svh; height: 68svh; }
+  .reader-heading { gap: 0.65rem; }
+  .reader-heading .btn { width: 100%; justify-content: center; }
+}
