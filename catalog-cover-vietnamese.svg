@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Nhập môn Văn hóa Việt Nam 001 by Nguyen Minh Anh">
+<rect width="600" height="900" fill="#155e75"/><rect x="28" y="28" width="544" height="844" rx="18" fill="none" stroke="#cffafe" stroke-width="4"/>
+<circle cx="500" cy="120" r="78" fill="#cffafe" opacity=".18"/><path d="M0 680 Q220 580 600 700 V900 H0Z" fill="#cffafe" opacity=".12"/>
+<text x="54" y="110" fill="#cffafe" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">PIM LIBRARY</text>
+<text x="54" y="355" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">Nhập môn Văn</text>
+<text x="54" y="420" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">hóa Việt Nam</text>
+<line x1="54" y1="490" x2="220" y2="490" stroke="#cffafe" stroke-width="6"/>
+<text x="54" y="555" fill="#cffafe" font-family="Arial,sans-serif" font-size="28">Nguyen Minh Anh</text>
+<text x="54" y="810" fill="#cffafe" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">VIETNAMESE COLLECTION</text>
+<text x="54" y="842" fill="white" opacity=".75" font-family="Arial,sans-serif" font-size="15">LOCAL DEMO COVER · SEARCH COLLECTION</text>
+</svg>

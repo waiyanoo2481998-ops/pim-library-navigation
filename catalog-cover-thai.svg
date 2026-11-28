@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Introduction to Thai Culture 001 by Somsak Prasert">
+<rect width="600" height="900" fill="#8b3a3a"/><rect x="28" y="28" width="544" height="844" rx="18" fill="none" stroke="#ffe4c4" stroke-width="4"/>
+<circle cx="500" cy="120" r="78" fill="#ffe4c4" opacity=".18"/><path d="M0 680 Q220 580 600 700 V900 H0Z" fill="#ffe4c4" opacity=".12"/>
+<text x="54" y="110" fill="#ffe4c4" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">PIM LIBRARY</text>
+<text x="54" y="355" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">Introduction to Thai</text>
+<text x="54" y="420" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">Culture 001</text>
+<line x1="54" y1="490" x2="220" y2="490" stroke="#ffe4c4" stroke-width="6"/>
+<text x="54" y="555" fill="#ffe4c4" font-family="Arial,sans-serif" font-size="28">Somsak Prasert</text>
+<text x="54" y="810" fill="#ffe4c4" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">THAI COLLECTION</text>
+<text x="54" y="842" fill="white" opacity=".75" font-family="Arial,sans-serif" font-size="15">LOCAL DEMO COVER · SEARCH COLLECTION</text>
+</svg>

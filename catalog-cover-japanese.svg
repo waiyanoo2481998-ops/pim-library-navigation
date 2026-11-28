@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Introduction to Japanese Culture 001 by Haruka Sato">
+<rect width="600" height="900" fill="#3f3cbb"/><rect x="28" y="28" width="544" height="844" rx="18" fill="none" stroke="#e0e7ff" stroke-width="4"/>
+<circle cx="500" cy="120" r="78" fill="#e0e7ff" opacity=".18"/><path d="M0 680 Q220 580 600 700 V900 H0Z" fill="#e0e7ff" opacity=".12"/>
+<text x="54" y="110" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">PIM LIBRARY</text>
+<text x="54" y="355" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">Introduction to Japanese</text>
+<text x="54" y="420" fill="white" font-family="Georgia,serif" font-size="48" font-weight="700">Culture 001</text>
+<line x1="54" y1="490" x2="220" y2="490" stroke="#e0e7ff" stroke-width="6"/>
+<text x="54" y="555" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="28">Haruka Sato</text>
+<text x="54" y="810" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">JAPANESE COLLECTION</text>
+<text x="54" y="842" fill="white" opacity=".75" font-family="Arial,sans-serif" font-size="15">LOCAL DEMO COVER · SEARCH COLLECTION</text>
+</svg>
