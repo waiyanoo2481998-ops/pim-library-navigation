@@ -94,11 +94,13 @@
           <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h9l4 2v16"/><path d="M3 21h18M15 3v18"/><circle cx="12" cy="12" r=".8"/></svg></span>
           <h3 data-i18n="guide.qr1h">At the entrance</h3>
           <p class="book-meta" data-i18n="guide.qr1p">Opens the home page, so you can search for a book before you walk in.</p>
+          <div class="guide-qr" data-qr-url="./index.html" aria-label="QR code for the library home page"><div class="guide-qr-code"></div><code>/index.html</code></div>
         </div>
         <div class="card">
           <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.2l3.4-.9 3 15.5-3.4.9z"/></svg></span>
           <h3 data-i18n="guide.qr2h">On bookcase end signs</h3>
           <p class="book-meta" data-i18n="guide.qr2p">Opens the map at that bookcase, and routes start from where you're standing.</p>
+          <div class="guide-qr" data-qr-url="./map.html?from=S5" aria-label="QR code for bookcase S5"><div class="guide-qr-code"></div><code>/map.html?from=S5</code></div>
         </div>
         <div class="card desktop-only">
           <span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></span>
@@ -117,5 +119,11 @@
   <script src="js/phone-qr.js"></script>
   <script src="js/dock.js"></script>
   <script src="js/theme.js"></script>
+  <script>
+    document.querySelectorAll('.guide-qr').forEach(function (box) {
+      var target = new URL(box.dataset.qrUrl, window.location.href).href;
+      new QRCode(box.querySelector('.guide-qr-code'), { text: target, width: 144, height: 144, correctLevel: QRCode.CorrectLevel.M });
+    });
+  </script>
 </body>
 </html>
