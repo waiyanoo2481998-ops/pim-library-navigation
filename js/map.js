@@ -206,10 +206,11 @@ function scrollMapTo(point) {
 const PIN_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>';
 
 function bookLines(book, where) {
-  const bookNo = String(book.id).padStart(3, '0');
+  const bookNo = book.bookNo || `BK-${String(book.id).padStart(3, '0')}`;
   return `<p class="book-author">${escapeHTML(book.author)}</p>
     <p class="book-number">${escapeHTML(t('map.bookNo', { n: bookNo }))}</p>
-    <p class="book-call">${escapeHTML(t('map.callNo', { n: book.callNumber || '—' }))}</p>
+    <p class="book-call">${escapeHTML(t('map.callNo', { n: book.codeNo || book.callNumber || '—' }))}</p>
+    ${book.language || book.format ? `<p class="book-meta">${escapeHTML([book.language, book.format].filter(Boolean).join(' · '))}</p>` : ''}
     ${where ? `<p class="book-where location">${PIN_ICON}<span>${escapeHTML(where)}</span></p>` : ''}
     ${borrowedNote(book)}`;
 }
@@ -413,7 +414,7 @@ function showAnswer(book, where) {
   els.answer.innerHTML = `
     <div>
       <strong>${escapeHTML(book.title)}</strong>
-      <span>${escapeHTML(t('map.bookNo', { n: String(book.id).padStart(3, '0') }))}</span>
+      <span>${escapeHTML(t('map.bookNo', { n: book.bookNo || `BK-${String(book.id).padStart(3, '0')}` }))}</span>
       <span>${escapeHTML(where)}</span>
       ${book.available ? '' : `<span class="badge borrowed">${t('book.borrowed')}</span>`}
     </div>

@@ -129,7 +129,7 @@ function matches(book) {
   if (state.zone && String(book.zone) !== state.zone) return false;
   if (state.available && !book.available) return false;
   if (state.shelf && book.shelf !== state.shelf) return false;
-  if (text && !`${book.title} ${book.author} ${book.category || ''} ${book.callNumber || ''}`.toLowerCase().includes(text)) return false;
+  if (text && !`${book.title} ${book.author} ${book.category || ''} ${book.language || ''} ${book.bookNo || ''} ${book.callNumber || ''}`.toLowerCase().includes(text)) return false;
   return true;
 }
 
@@ -220,10 +220,18 @@ function bookCard(book) {
           <span class="avail${book.available ? '' : ' borrowed'}">${t(book.available ? 'book.available' : 'book.borrowed')}</span>
         </div>
         <p class="book-author">${escapeHTML(book.author)}${book.category ? ` · ${escapeHTML(book.category)}` : ''}</p>
+        <div class="book-badges">
+          ${book.bookNo ? `<span class="book-badge book-no">${escapeHTML(book.bookNo)}</span>` : ''}
+          ${book.language ? `<span class="book-badge">${escapeHTML(book.language)}</span>` : ''}
+          ${book.format ? `<span class="book-badge format">${escapeHTML(book.format)}</span>` : ''}
+        </div>
         <p class="book-where${shelf ? ' location' : ''}">${PIN_ICON}<span>${escapeHTML(where)}</span></p>
         ${shelf ? `<p class="book-area">${escapeHTML(area)}</p>` : ''}
-        <p class="book-call">${escapeHTML(book.callNumber)}</p>
+        <p class="book-call"><strong>Code No. / Call No.</strong> ${escapeHTML(book.codeNo || book.callNumber || '—')}</p>
         <div class="book-actions">
+          ${hasLink(book.readOnline)
+            ? `<a class="btn btn-small read-online" href="${escapeHTML(book.readOnline)}" target="_blank" rel="noopener">Read Online</a>`
+            : ''}
           ${hasLink(book.catalogueUrl)
             ? `<a class="text-link muted" href="${escapeHTML(book.catalogueUrl)}" target="_blank" rel="noopener">${t('book.catalogue')}</a>`
             : ''}
