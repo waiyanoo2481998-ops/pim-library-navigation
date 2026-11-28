@@ -56,6 +56,13 @@
   }
 
   function openBook(button) {
+    // iOS Safari does not reliably render a PDF nested inside an iframe.
+    // Open the same-site PDF directly on narrow screens so the native mobile
+    // document reader can display it, while desktop keeps the in-page reader.
+    if (button.dataset.mobileUrl && window.matchMedia('(max-width: 700px)').matches) {
+      window.location.href = button.dataset.mobileUrl;
+      return;
+    }
     readerTitle.textContent = button.dataset.title;
     frame.src = button.dataset.readerUrl;
     readerFallback.href = button.dataset.readerUrl;
