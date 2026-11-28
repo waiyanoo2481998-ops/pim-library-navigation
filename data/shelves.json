@@ -1,0 +1,304 @@
+[
+  {
+    "id": "S1",
+    "zone": 9,
+    "category": "Thai Book",
+    "categoryJa": "タイ語図書",
+    "categoryKo": "태국어 도서",
+    "categoryMs": "Buku Bahasa Thai",
+    "categoryMy": "ထိုင်းစာအုပ်",
+    "categoryVi": "Sách tiếng Thái",
+    "categoryZh": "泰文书",
+    "categoryTh": "หนังสือภาษาไทย",
+    "rows": 5,
+    "columns": 4,
+    "x": 46.8,
+    "y": 78.9,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        46.8,
+        66.0
+      ]
+    ]
+  },
+  {
+    "id": "S2",
+    "zone": 9,
+    "category": "Thai Book",
+    "categoryJa": "タイ語図書",
+    "categoryKo": "태국어 도서",
+    "categoryMs": "Buku Bahasa Thai",
+    "categoryMy": "ထိုင်းစာအုပ်",
+    "categoryVi": "Sách tiếng Thái",
+    "categoryZh": "泰文书",
+    "categoryTh": "หนังสือภาษาไทย",
+    "rows": 5,
+    "columns": 4,
+    "x": 48.5,
+    "y": 79.4,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.5,
+        66.9
+      ]
+    ]
+  },
+  {
+    "id": "S3",
+    "zone": 9,
+    "category": "Thai Book",
+    "categoryJa": "タイ語図書",
+    "categoryKo": "태국어 도서",
+    "categoryMs": "Buku Bahasa Thai",
+    "categoryMy": "ထိုင်းစာအုပ်",
+    "categoryVi": "Sách tiếng Thái",
+    "categoryZh": "泰文书",
+    "categoryTh": "หนังสือภาษาไทย",
+    "rows": 5,
+    "columns": 4,
+    "x": 50.2,
+    "y": 79.9,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        50.2,
+        67.6
+      ]
+    ]
+  },
+  {
+    "id": "S4",
+    "zone": 9,
+    "category": "English Book",
+    "categoryTh": "หนังสือภาษาอังกฤษ",
+    "rows": 5,
+    "columns": 4,
+    "x": 51.8,
+    "y": 80.4,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        51.8,
+        68.1
+      ]
+    ]
+  },
+  {
+    "id": "S5",
+    "zone": 9,
+    "category": "English Book",
+    "categoryTh": "หนังสือภาษาอังกฤษ",
+    "rows": 5,
+    "columns": 4,
+    "x": 53.7,
+    "y": 81.0,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        53.7,
+        68.8
+      ]
+    ]
+  },
+  {
+    "id": "S6",
+    "zone": 9,
+    "category": "English Book",
+    "categoryTh": "หนังสือภาษาอังกฤษ",
+    "rows": 5,
+    "columns": 4,
+    "x": 55.5,
+    "y": 81.5,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        55.5,
+        69.4
+      ]
+    ]
+  },
+  {
+    "id": "S7",
+    "zone": 9,
+    "category": "English Book",
+    "categoryTh": "หนังสือภาษาอังกฤษ",
+    "rows": 5,
+    "columns": 4,
+    "x": 57.3,
+    "y": 82.1,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        57.3,
+        70.0
+      ]
+    ]
+  },
+  {
+    "id": "S8",
+    "zone": 9,
+    "category": "English Book",
+    "categoryTh": "หนังสือภาษาอังกฤษ",
+    "rows": 5,
+    "columns": 4,
+    "x": 59.3,
+    "y": 82.7,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        58.5,
+        70.5
+      ],
+      [
+        59.3,
+        70.5
+      ]
+    ]
+  },
+  {
+    "id": "S9",
+    "zone": 9,
+    "category": "Chinese | Japanese | Korean Book",
+    "categoryTh": "หนังสือภาษาจีน | ญี่ปุ่น | เกาหลี",
+    "rows": 5,
+    "columns": 4,
+    "x": 61.2,
+    "y": 83.3,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        58.5,
+        70.5
+      ],
+      [
+        61.2,
+        70.8
+      ]
+    ]
+  },
+  {
+    "id": "S10",
+    "zone": 9,
+    "category": "Chinese | Japanese | Korean Book",
+    "categoryTh": "หนังสือภาษาจีน | ญี่ปุ่น | เกาหลี",
+    "rows": 5,
+    "columns": 4,
+    "x": 63.0,
+    "y": 83.9,
+    "route": [
+      [
+        36.6,
+        60.6
+      ],
+      [
+        42.7,
+        63.7
+      ],
+      [
+        48.8,
+        67.1
+      ],
+      [
+        58.5,
+        70.5
+      ],
+      [
+        63.0,
+        71.0
+      ]
+    ]
+  }
+]

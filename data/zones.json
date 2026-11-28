@@ -1,0 +1,280 @@
+{
+  "youAreHere": {
+    "x": 28.5,
+    "y": 58.3
+  },
+  "zones": [
+    {
+      "id": 1,
+      "name": "Loan & Return",
+      "nameJa": "貸出・返却",
+      "nameKo": "대출 및 반납",
+      "nameMs": "Pinjam & Pulang",
+      "nameMy": "ချေးငှား / ပြန်အပ်",
+      "nameVi": "Mượn & Trả",
+      "nameZh": "借还书",
+      "nameTh": "ยืม-คืนหนังสือ",
+      "description": "The service counter right by the entrance. Borrow, return and renew books here, and ask staff for help.",
+      "x": 31.3,
+      "y": 53.3,
+      "route": [],
+      "descriptionTh": "เคาน์เตอร์บริการข้างทางเข้า ยืม คืน และต่ออายุหนังสือได้ที่นี่ และสอบถามเจ้าหน้าที่ได้"
+    },
+    {
+      "id": 2,
+      "name": "New Book",
+      "nameJa": "新着図書",
+      "nameKo": "신착 도서",
+      "nameMs": "Buku Baharu",
+      "nameMy": "စာအုပ်အသစ်",
+      "nameVi": "Sách mới",
+      "nameZh": "新书",
+      "nameTh": "หนังสือใหม่",
+      "description": "Recently added titles on display shelves along the upper corridor. Check here first for the newest books.",
+      "x": 34.9,
+      "y": 46.5,
+      "route": [
+        [
+          31.7,
+          54.2
+        ]
+      ],
+      "descriptionTh": "หนังสือที่เพิ่งเข้าใหม่ วางบนชั้นจัดแสดงตามทางเดินด้านบน ดูที่นี่ก่อนถ้าอยากได้หนังสือใหม่ล่าสุด"
+    },
+    {
+      "id": 3,
+      "name": "Study Room",
+      "nameJa": "学習室",
+      "nameKo": "스터디룸",
+      "nameMs": "Bilik Belajar",
+      "nameMy": "လေ့လာခန်း",
+      "nameVi": "Phòng học nhóm",
+      "nameZh": "学习室",
+      "nameTh": "ห้องศึกษาค้นคว้า",
+      "description": "Enclosed group study rooms in the upper wing.",
+      "x": 47.3,
+      "y": 28.9,
+      "route": [
+        [
+          34.9,
+          46.5
+        ],
+        [
+          37.8,
+          39.3
+        ],
+        [
+          41.5,
+          35.2
+        ]
+      ],
+      "descriptionTh": "ห้องศึกษาค้นคว้าแบบกลุ่มในปีกด้านบน"
+    },
+    {
+      "id": 4,
+      "name": "Foreign Book",
+      "nameJa": "洋書",
+      "nameKo": "외국어 도서",
+      "nameMs": "Buku Bahasa Asing",
+      "nameMy": "နိုင်ငံခြားစာအုပ်",
+      "nameVi": "Sách ngoại văn",
+      "nameZh": "外文书",
+      "nameTh": "หนังสือภาษาต่างประเทศ",
+      "description": "Selected world literature in translation, on display shelves along the upper corridor.",
+      "x": 52.0,
+      "y": 41.6,
+      "route": [
+        [
+          39.0,
+          50.8
+        ],
+        [
+          47.6,
+          49.5
+        ]
+      ],
+      "descriptionTh": "วรรณกรรมโลกฉบับแปลที่คัดสรรมา วางบนชั้นจัดแสดงตามทางเดินด้านบน"
+    },
+    {
+      "id": 5,
+      "name": "Multimedia Room",
+      "nameJa": "マルチメディア室",
+      "nameKo": "멀티미디어실",
+      "nameMs": "Bilik Multimedia",
+      "nameMy": "မာလ်တီမီဒီယာခန်း",
+      "nameVi": "Phòng đa phương tiện",
+      "nameZh": "多媒体室",
+      "nameTh": "ห้องมัลติมีเดีย",
+      "description": "Room for watching videos and using multimedia materials, next to the upper fire exit.",
+      "x": 58.5,
+      "y": 24.8,
+      "route": [
+        [
+          39.0,
+          50.8
+        ],
+        [
+          48.8,
+          49.5
+        ],
+        [
+          65.2,
+          46.7
+        ],
+        [
+          66.5,
+          33.9
+        ]
+      ],
+      "descriptionTh": "ห้องสำหรับดูวิดีโอและใช้สื่อมัลติมีเดีย อยู่ติดกับทางหนีไฟด้านบน"
+    },
+    {
+      "id": 6,
+      "name": "Journal / Magazine",
+      "nameJa": "雑誌・ジャーナル",
+      "nameKo": "저널 / 잡지",
+      "nameMs": "Jurnal / Majalah",
+      "nameMy": "ဂျာနယ် / မဂ္ဂဇင်း",
+      "nameVi": "Tạp chí",
+      "nameZh": "期刊 / 杂志",
+      "nameTh": "วารสาร / นิตยสาร",
+      "description": "Journals and magazines with reading tables in the upper-right wing. Current issues are on the display racks.",
+      "x": 85.1,
+      "y": 28.9,
+      "route": [
+        [
+          39.0,
+          50.8
+        ],
+        [
+          48.8,
+          49.5
+        ],
+        [
+          65.2,
+          46.7
+        ],
+        [
+          70.1,
+          43.4
+        ],
+        [
+          77.4,
+          39.3
+        ]
+      ],
+      "descriptionTh": "วารสารและนิตยสาร พร้อมโต๊ะอ่านหนังสือในปีกด้านขวาบน ฉบับล่าสุดอยู่บนชั้นจัดแสดง"
+    },
+    {
+      "id": 7,
+      "name": "Internet Zone",
+      "nameJa": "インターネットゾーン",
+      "nameKo": "인터넷 존",
+      "nameMs": "Zon Internet",
+      "nameMy": "အင်တာနက်ဇုန်",
+      "nameVi": "Khu Internet",
+      "nameZh": "网络区",
+      "nameTh": "โซนอินเทอร์เน็ต",
+      "description": "Computers for searching the catalogue, research and printing, at the start of the lower wing.",
+      "x": 32.1,
+      "y": 72.8,
+      "route": [
+        [
+          31.1,
+          61.7
+        ]
+      ],
+      "descriptionTh": "คอมพิวเตอร์สำหรับค้นหาแคตตาล็อก ค้นคว้า และพิมพ์งาน อยู่ต้นปีกด้านล่าง"
+    },
+    {
+      "id": 8,
+      "name": "Newspaper",
+      "nameJa": "新聞",
+      "nameKo": "신문",
+      "nameMs": "Akhbar",
+      "nameMy": "သတင်းစာ",
+      "nameVi": "Báo",
+      "nameZh": "报纸",
+      "nameTh": "หนังสือพิมพ์",
+      "description": "Today's Thai and English newspapers, just past the Loan & Return counter.",
+      "x": 36.5,
+      "y": 56.6,
+      "route": [],
+      "descriptionTh": "หนังสือพิมพ์ภาษาไทยและภาษาอังกฤษประจำวัน อยู่ถัดจากเคาน์เตอร์ยืม-คืน"
+    },
+    {
+      "id": 9,
+      "name": "Thai Book",
+      "nameJa": "タイ語図書",
+      "nameKo": "태국어 도서",
+      "nameMs": "Buku Bahasa Thai",
+      "nameMy": "ထိုင်းစာအုပ်",
+      "nameVi": "Sách tiếng Thái",
+      "nameZh": "泰文书",
+      "nameTh": "หนังสือภาษาไทย",
+      "description": "The main shelf area in the lower wing, where most books are: Thai, English, and Chinese, Japanese and Korean books, shelved by call number. Choose a bookcase to see its rows and columns.",
+      "x": 51.1,
+      "y": 79.7,
+      "route": [
+        [
+          36.6,
+          60.6
+        ],
+        [
+          42.7,
+          63.7
+        ],
+        [
+          48.8,
+          67.1
+        ],
+        [
+          51.1,
+          67.8
+        ]
+      ],
+      "descriptionTh": "พื้นที่ชั้นหนังสือหลักในปีกด้านล่าง เป็นที่อยู่ของหนังสือส่วนใหญ่ ทั้งภาษาไทย ภาษาอังกฤษ และภาษาจีน ญี่ปุ่น เกาหลี จัดเรียงตามเลขเรียกหนังสือ เลือกตู้เพื่อดูชั้นและช่อง"
+    },
+    {
+      "id": 10,
+      "name": "Reference Book / Thesis / Dissertation",
+      "nameJa": "参考図書 / 論文 / 学位論文",
+      "nameKo": "참고도서 / 학위논문 / 논문",
+      "nameMs": "Buku Rujukan / Tesis / Disertasi",
+      "nameMy": "ကိုးကားစာအုပ် / စာတမ်း / ဘွဲ့လွန်စာတမ်း",
+      "nameVi": "Sách tham khảo / luận văn / luận án",
+      "nameZh": "参考书 / 论文 / 学位论文",
+      "nameTh": "หนังสืออ้างอิง / วิทยานิพนธ์ / ดุษฎีนิพนธ์",
+      "description": "Reference books, theses and dissertations in the lower-right wing, with reading tables.",
+      "x": 81.7,
+      "y": 81.7,
+      "route": [
+        [
+          36.6,
+          60.6
+        ],
+        [
+          42.7,
+          63.7
+        ],
+        [
+          48.8,
+          67.1
+        ],
+        [
+          58.5,
+          70.5
+        ],
+        [
+          67.7,
+          71.5
+        ],
+        [
+          72.0,
+          75.2
+        ]
+      ],
+      "descriptionTh": "หนังสืออ้างอิง วิทยานิพนธ์ และดุษฎีนิพนธ์ ในปีกด้านขวาล่าง พร้อมโต๊ะอ่านหนังสือ"
+    }
+  ]
+}
