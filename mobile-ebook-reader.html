@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reading Ebook</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: #eef2f7; }
+    .mobile-reader { max-width: 860px; margin: 0 auto; padding: 16px 12px 40px; }
+    .mobile-reader__bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 12px; margin-bottom: 14px; background: rgba(255,255,255,.96); border: 1px solid #dbe3ed; border-radius: 14px; box-shadow: 0 6px 20px rgba(22,38,62,.08); }
+    .mobile-reader__back { text-decoration: none; font-weight: 700; white-space: nowrap; }
+    .mobile-reader__title { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+    .mobile-reader__controls { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 12px 0 18px; }
+    .mobile-reader__controls button { min-width: 42px; min-height: 40px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; font-size: 18px; }
+    .mobile-reader__page { font-variant-numeric: tabular-nums; color: #475569; }
+    #ebook-pages { display: grid; gap: 14px; justify-items: center; }
+    .ebook-page { display: block; width: 100%; height: auto; background: #fff; border-radius: 4px; box-shadow: 0 2px 12px rgba(15,23,42,.14); }
+    .reader-message { padding: 28px 18px; text-align: center; color: #475569; background: #fff; border-radius: 14px; }
+    .reader-message[hidden] { display: none; }
+    @media (min-width: 701px) { .mobile-reader { padding-top: 28px; } }
+  </style>
+</head>
+<body>
+  <main class="mobile-reader" aria-live="polite">
+    <div class="mobile-reader__bar">
+      <a class="mobile-reader__back" href="ebooks.html">← Back</a>
+      <div id="ebook-title" class="mobile-reader__title">Reading Ebook</div>
+    </div>
+    <div class="mobile-reader__controls" aria-label="Page controls">
+      <button id="previous-page" type="button" aria-label="Previous page">‹</button>
+      <span id="page-label" class="mobile-reader__page">Loading…</span>
+      <button id="next-page" type="button" aria-label="Next page">›</button>
+    </div>
+    <div id="reader-message" class="reader-message">Loading the book inside the website…</div>
+    <div id="ebook-pages"></div>
+  </main>
+  <script src="vendor/pdf.min.js"></script>
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const pdfUrl = params.get('pdf');
+      const title = params.get('title') || 'Reading Ebook';
+      const titleNode = document.querySelector('#ebook-title');
+      const pageLabel = document.querySelector('#page-label');
+      const message = document.querySelector('#reader-message');
+      const pages = document.querySelector('#ebook-pages');
+      const previous = document.querySelector('#previous-page');
+      const next = document.querySelector('#next-page');
+      let pdf;
+      let currentPage = 1;
+      titleNode.textContent = title;
+      document.title = title + ' · PIM Library';
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
+      function updateControls() {
+        pageLabel.textContent = pdf ? `${currentPage} / ${pdf.numPages}` : 'Loading…';
+        previous.disabled = !pdf || currentPage <= 1;
+        next.disabled = !pdf || currentPage >= pdf.numPages;
+      }
+      async function renderPage(number) {
+        const source = await pdf.getPage(number);
+        const viewport = source.getViewport({ scale: 1 });
+        const maxWidth = Math.min(pages.clientWidth || 820, 820);
+        const scale = Math.max(1, maxWidth / viewport.width) * (window.devicePixelRatio > 1 ? 1.15 : 1);
+        const renderViewport = source.getViewport({ scale });
+        const canvas = document.createElement('canvas');
+        canvas.className = 'ebook-page';
+        canvas.width = Math.ceil(renderViewport.width);
+        canvas.height = Math.ceil(renderViewport.height);
+        canvas.style.width = '100%';
+        canvas.setAttribute('aria-label', `Page ${number}`);
+        pages.replaceChildren(canvas);
+        await source.render({ canvasContext: canvas.getContext('2d', { alpha: false }), viewport: renderViewport }).promise;
+        message.hidden = true;
+        updateControls();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      async function start() {
+        if (!pdfUrl) throw new Error('This book link is missing its PDF source.');
+        pdf = await pdfjsLib.getDocument({ url: pdfUrl, disableAutoFetch: false, disableStream: false }).promise;
+        await renderPage(currentPage);
+      }
+      previous.addEventListener('click', () => { if (currentPage > 1) { currentPage -= 1; renderPage(currentPage); } });
+      next.addEventListener('click', () => { if (pdf && currentPage < pdf.numPages) { currentPage += 1; renderPage(currentPage); } });
+      updateControls();
+      start().catch(error => {
+        console.error(error);
+        message.textContent = 'ဒီစာအုပ်ကို website အတွင်း ဖွင့်မရသေးပါ။ Please try again.';
+        message.hidden = false;
+      });
+    })();
+  </script>
+</body>
+</html>
